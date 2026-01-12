@@ -1,0 +1,243 @@
+.container {
+  height: 100%;
+  background-color: #f5f5f5;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+  padding: 28px 24px 20px;
+  color: #ffffff;
+  position: relative;
+}
+
+.switchButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.switchIcon {
+  font-size: 20px;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+  }
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.welcomeTitle {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.welcomeSubtitle {
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.searchContainer {
+  max-width: 640px;
+  margin: 0 auto 16px;
+  transition: transform 0.2s ease;
+}
+
+.searchFocused {
+  transform: scale(1.02);
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  font-size: 18px;
+  color: #605e5c;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.searchBox {
+  width: 100%;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  :global(.ms-SearchBox-iconContainer) {
+    display: none;
+  }
+
+  :global(.ms-SearchBox) {
+    border: none;
+    background: transparent;
+    height: auto;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  :global(.ms-SearchBox-field) {
+    font-size: 16px;
+    padding: 14px 16px 14px 44px;
+    min-height: auto;
+    color: #323130;
+
+    &::placeholder {
+      color: #8a8886;
+    }
+  }
+
+  :global(.ms-SearchBox-clearButton) {
+    margin-right: 8px;
+  }
+}
+
+.searchFocused .searchBox {
+  border-color: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.quickActions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.quickActionBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+
+  i {
+    font-size: 14px;
+  }
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.tabBar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0 24px;
+}
+
+.tabNav {
+  display: flex;
+  gap: 4px;
+  padding: 12px 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.tabItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 20px;
+  color: #616161;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #f5f5f5;
+    color: #242424;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #0078d4;
+    outline-offset: 2px;
+  }
+}
+
+.tabIcon {
+  font-size: 16px;
+}
+
+.tabItemActive {
+  background: #e8f4fd;
+  color: #0078d4;
+
+  &:hover {
+    background: #deecf9;
+    color: #0078d4;
+  }
+
+  .tabIcon {
+    color: #0078d4;
+  }
+}
+
+.content {
+  padding: 24px;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  background: #f5f5f5;
+}
+
+.ticketsTitle {
+  font-weight: 600;
+}
+
+.ticketsSubtitle {
+  color: #605e5c;
+}
+
+.pivot {
+  display: none;
+}
+
+

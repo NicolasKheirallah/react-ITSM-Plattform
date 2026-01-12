@@ -1,0 +1,328 @@
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.cartHeader {
+  padding: 20px 24px;
+  border-bottom: 1px solid #edebe9;
+}
+
+.cartTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cartSubtitle {
+  font-size: 13px;
+  color: #605e5c;
+}
+
+.cartItemsList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+}
+
+.cartItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: #ffffff;
+  border: 1px solid #edebe9;
+  border-radius: 4px;
+  transition: border-color 0.15s ease;
+
+  &:hover {
+    border-color: #0078d4;
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.cartItemIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #f3f2f1;
+}
+
+.cartItemIconInner {
+  font-size: 18px;
+  color: var(--item-color, #0078d4);
+}
+
+.cartItemContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.cartItemName {
+  font-weight: 600;
+  font-size: 14px;
+  color: #323130;
+  margin-bottom: 2px;
+}
+
+.cartItemCategory {
+  font-size: 12px;
+  color: #605e5c;
+  margin-bottom: 4px;
+}
+
+.cartItemMeta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.cartItemMetaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #605e5c;
+}
+
+.cartItemPrice {
+  font-size: 14px;
+  font-weight: 600;
+  color: #323130;
+  white-space: nowrap;
+}
+
+.cartItemPriceFree {
+  color: #107c10;
+}
+
+.cartItemActions {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.statusReady {
+  background: #dff6dd;
+  color: #107c10;
+}
+
+.statusPending {
+  background: #fff4ce;
+  color: #8a6914;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.emptyIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f3f2f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.emptyIconInner {
+  font-size: 24px;
+  color: #a19f9d;
+}
+
+.emptyTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 4px;
+}
+
+.emptyMessage {
+  font-size: 13px;
+  color: #605e5c;
+  margin-bottom: 16px;
+}
+
+.orderSummary {
+  margin: 16px 24px 0;
+  padding: 16px;
+  background: #faf9f8;
+  border-radius: 4px;
+}
+
+.summaryTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: #605e5c;
+  margin-bottom: 8px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+}
+
+.summaryLabel {
+  color: #605e5c;
+}
+
+.summaryValue {
+  font-weight: 500;
+  color: #323130;
+}
+
+.summaryTotal {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #edebe9;
+}
+
+.summaryTotalLabel {
+  font-weight: 600;
+  color: #323130;
+}
+
+.summaryTotalValue {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+}
+
+.cartFooter {
+  padding: 16px 24px;
+  background: #ffffff;
+  border-top: 1px solid #edebe9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerActions {
+  display: flex;
+  gap: 8px;
+}
+
+.checkoutButton {
+  background: #0078d4;
+  border: none;
+}
+
+.deleteConfirmDialog {
+  padding: 8px 0;
+}
+
+.deleteItemName {
+  font-weight: 600;
+  margin: 8px 0;
+  padding: 8px 12px;
+  background: #f3f2f1;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.confirmationContent {
+  padding: 8px 0;
+}
+
+.confirmationList {
+  max-height: 160px;
+  overflow-y: auto;
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.confirmationItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-bottom: 1px solid #edebe9;
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.confirmationIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f2f1;
+  flex-shrink: 0;
+  font-size: 12px;
+  color: #0078d4;
+}
+
+.cartProgress {
+  display: none;
+  height: 4px;
+  background: #edebe9;
+  border-radius: 2px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.cartProgressBar {
+  height: 100%;
+  background: #0078d4;
+  border-radius: 2px;
+  transition: width 0.3s ease-in-out;
+}
+
+.successContainer {
+  height: 100%;
+  padding: 24px;
+  text-align: center;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.successIconWrapper {
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  i {
+    font-size: 48px;
+    color: #107c10;
+  }
+}
+
+

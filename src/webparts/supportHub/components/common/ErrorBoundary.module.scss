@@ -1,0 +1,68 @@
+.errorContainer {
+  padding: 48px 24px;
+  text-align: center;
+  background-color: #fef2f2;
+  border-radius: 8px;
+  margin: 16px;
+}
+
+.errorIcon {
+  font-size: 48px;
+  color: #dc2626;
+  margin-bottom: 16px;
+}
+
+.errorTitle {
+  font-weight: 600;
+  color: #991b1b;
+}
+
+.errorMessage {
+  color: #7f1d1d;
+  max-width: 400px;
+}
+
+.devStack {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 4px;
+  border: 1px solid #fca5a5;
+  max-width: 500px;
+  text-align: left;
+}
+
+.devHeader {
+  font-weight: 600;
+  color: #dc2626;
+}
+
+.devStackTrace {
+  font-family: monospace;
+  white-space: pre-wrap;
+  color: #7f1d1d;
+  margin-top: 8px;
+}
+
+.featureFallback {
+  padding: 32px;
+  text-align: center;
+  background-color: #fff7ed;
+  border-radius: 8px;
+  border: 1px solid #fed7aa;
+}
+
+.featureIcon {
+  font-size: 32px;
+  color: #ea580c;
+}
+
+.featureTitle {
+  font-weight: 600;
+  color: #9a3412;
+}
+
+.featureMessage {
+  color: #7c2d12;
+}
+
+

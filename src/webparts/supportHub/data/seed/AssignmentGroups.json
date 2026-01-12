@@ -1,0 +1,50 @@
+[
+  {
+    "Title": "Service Desk",
+    "GroupId": "GRP-SD",
+    "Description": "Tier 1 service desk",
+    "Email": "servicedesk@contoso.com",
+    "ManagerId": "mgr-sd",
+    "IsActive": true
+  },
+  {
+    "Title": "Workplace Support",
+    "GroupId": "GRP-WKS",
+    "Description": "Endpoint and workplace support",
+    "Email": "workplace@contoso.com",
+    "ManagerId": "mgr-wks",
+    "IsActive": true
+  },
+  {
+    "Title": "Network Operations",
+    "GroupId": "GRP-NOC",
+    "Description": "Network operations center",
+    "Email": "noc@contoso.com",
+    "ManagerId": "mgr-noc",
+    "IsActive": true
+  },
+  {
+    "Title": "Messaging Team",
+    "GroupId": "GRP-MSG",
+    "Description": "Exchange Online and mail flow",
+    "Email": "messaging@contoso.com",
+    "ManagerId": "mgr-msg",
+    "IsActive": true
+  },
+  {
+    "Title": "Security Operations",
+    "GroupId": "GRP-SEC",
+    "Description": "Security monitoring and response",
+    "Email": "secops@contoso.com",
+    "ManagerId": "mgr-sec",
+    "IsActive": true
+  },
+  {
+    "Title": "Business Applications",
+    "GroupId": "GRP-APP",
+    "Description": "Line-of-business application support",
+    "Email": "apps@contoso.com",
+    "ManagerId": "mgr-app",
+    "IsActive": true
+  }
+]

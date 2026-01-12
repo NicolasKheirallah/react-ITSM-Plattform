@@ -1,0 +1,487 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-border-hover: #c7c7c7;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-warning: #ffaa44;
+$color-error: #d13438;
+$color-purple: #5c2d91;
+
+.container {
+  padding: 0;
+  max-width: 100%;
+}
+
+.tabContent {
+  padding-top: 24px;
+
+  > .header {
+    margin-bottom: 24px;
+  }
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.secondaryText {
+  color: $color-text-secondary;
+}
+
+.optionCard {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-bottom: 16px;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.templateList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.templateRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  margin-bottom: 0;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  position: relative;
+
+  &:hover {
+    border-color: $color-border-hover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transform: translateY(-1px);
+
+    .hoverActions {
+      opacity: 1;
+    }
+  }
+}
+
+.templateIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+  transition: transform 0.2s ease;
+
+  .templateRow:hover & {
+    transform: scale(1.05);
+  }
+}
+
+.templateContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.templateName {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.templateMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: $color-text-secondary;
+  
+  i {
+    font-size: 12px;
+    color: $color-text-tertiary;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  background: $color-background-subtle;
+  color: $color-text-secondary;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+
+  &.active {
+    background: rgba($color-success, 0.1);
+    color: darken($color-success, 5%);
+  }
+
+  &.inactive {
+    background: rgba($color-text-tertiary, 0.1);
+    color: $color-text-tertiary;
+  }
+}
+
+.hoverActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 0 16px;
+  background: linear-gradient(90deg, transparent 0%, #ffffff 20%);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 180px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.actionBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+  background: $color-background;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+
+  &:hover {
+    background: rgba($color-brand, 0.1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    transform: scale(1.05);
+
+    i {
+      color: $color-brand;
+    }
+  }
+
+  &:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+    &:hover {
+      background: $color-background;
+      transform: none;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+      i { color: $color-text-secondary; }
+    }
+  }
+
+  i {
+    font-size: 14px;
+    color: $color-text-secondary;
+    transition: color 0.2s ease;
+  }
+}
+
+.deleteBtn {
+  cursor: pointer;
+
+  &:hover {
+    background: rgba($color-error, 0.1) !important;
+
+    i {
+      color: $color-error !important;
+    }
+  }
+}
+
+.itemTypeSimple {
+  background-color: "[theme:themeLighter, default: #deecf9]";
+}
+
+.itemTypeSharepointPage {
+  background-color: #deecf9;
+}
+
+.itemTypeExternal {
+  background-color: #dff6dd;
+}
+
+.itemTypeDefault {
+  background-color: "[theme:neutralLighter, default: #f3f2f1]";
+}
+
+.itemTypeSharepointSource {
+  background-color: "[theme:themeLighter, default: #deecf9]";
+}
+
+.dialogContent {
+
+  :global(.ms-Dialog-inner) {
+    padding: 24px;
+  }
+}
+
+.iconPickerContainer {
+  flex: 1;
+}
+
+.filePickerContainer {
+  margin-bottom: 5px;
+  min-width: 120px;
+}
+
+.richTextContainer {
+  border: 1px solid $color-border;
+  border-radius: 4px;
+  min-height: 200px;
+  
+  :global(.ql-toolbar) {
+    border-bottom: 1px solid $color-border;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+  }
+  
+  :global(.ql-container) {
+    border: none;
+  }
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 32px;
+  color: $color-text-secondary;
+  background: $color-background;
+  border: 2px dashed $color-border;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: rgba($color-brand, 0.3);
+    background: rgba($color-brand, 0.02);
+  }
+}
+
+.emptyStateIcon {
+  font-size: 56px;
+  color: rgba($color-brand, 0.4);
+  margin-bottom: 20px;
+  display: inline-block;
+  padding: 16px;
+  background: rgba($color-brand, 0.08);
+  border-radius: 16px;
+}
+
+.emptyStateTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.emptyStateMessage {
+  font-size: 14px;
+  color: $color-text-secondary;
+  margin-bottom: 24px;
+  line-height: 1.5;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.marginBottom8 {
+  margin-bottom: 8px;
+}
+
+.marginBottom16 {
+  margin-bottom: 16px;
+}
+
+.templateSelector {
+  padding: 24px;
+}
+
+.templateGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.templateCard {
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid $color-border;
+  background: $color-background;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    border-color: $color-brand;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.templateCardIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  font-size: 28px;
+  background: linear-gradient(135deg, rgba($color-brand, 0.1), rgba($color-brand, 0.15));
+  color: $color-brand;
+}
+
+.templateCardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.templateCardDescription {
+  font-size: 13px;
+  color: $color-text-secondary;
+  line-height: 1.5;
+}
+
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 8px 0;
+}
+
+.panelSection {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.panelSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid $color-border;
+}
+
+.panelSectionIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+
+  &.info {
+    background: rgba($color-brand, 0.1);
+    color: $color-brand;
+  }
+
+  &.content {
+    background: rgba($color-purple, 0.1);
+    color: $color-purple;
+  }
+
+  &.appearance {
+    background: rgba($color-success, 0.1);
+    color: $color-success;
+  }
+
+  &.security {
+    background: rgba($color-warning, 0.1);
+    color: darken($color-warning, 15%);
+  }
+
+  &.sharepoint {
+    background: rgba($color-brand, 0.1);
+    color: $color-brand;
+  }
+}
+
+.panelSectionTitle {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.panelTitleText {
+  font-size: 15px;
+  font-weight: 600;
+  color: $color-text-primary;
+  line-height: 1.3;
+}
+
+.panelDescriptionText {
+  font-size: 12px;
+  color: $color-text-secondary;
+  line-height: 1.4;
+}
+
+.typeBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "m365-support-hub-client-side-solution",
+    "id": "a5c4e8f2-1b3d-4e6a-9c8b-7d2e5f4a3b1c",
+    "version": "0.0.0.5",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Nicolas Kheirallah",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "Microsoft 365 Support Hub - Enterprise IT Service Management"
+      },
+      "longDescription": {
+        "default": "A comprehensive IT Service Management solution featuring Incident/Request Management, Change Management, CMDB, and SLA tracking. Designed as a first-party Microsoft 365 experience."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": ["Productivity"]
+    },
+    "features": [
+      {
+        "title": "M365 Support Hub",
+        "description": "Enterprise IT Service Management web part",
+        "id": "b6d5e9f3-2c4a-5f7b-0d9e-8a3c6b1d4e2f",
+        "version": "1.0.0.0"
+      }
+    ],
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.ReadBasic.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "People.Read"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "DeviceManagementManagedDevices.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "DeviceManagementManagedDevices.ReadWrite.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "DeviceManagementConfiguration.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Organization.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "User.ReadWrite.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Directory.Read.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Directory.ReadWrite.All"
+      },
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Group.Read.All"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/m365-support-hub.sppkg"
+  }
+}

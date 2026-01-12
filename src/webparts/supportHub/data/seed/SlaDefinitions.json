@@ -1,0 +1,30 @@
+[
+  {
+    "Title": "Critical",
+    "Priority": "critical",
+    "ResponseTimeMinutes": 30,
+    "ResolutionTimeMinutes": 240,
+    "IsActive": true
+  },
+  {
+    "Title": "High",
+    "Priority": "high",
+    "ResponseTimeMinutes": 60,
+    "ResolutionTimeMinutes": 480,
+    "IsActive": true
+  },
+  {
+    "Title": "Medium",
+    "Priority": "medium",
+    "ResponseTimeMinutes": 240,
+    "ResolutionTimeMinutes": 1440,
+    "IsActive": true
+  },
+  {
+    "Title": "Low",
+    "Priority": "low",
+    "ResponseTimeMinutes": 480,
+    "ResolutionTimeMinutes": 2880,
+    "IsActive": true
+  }
+]

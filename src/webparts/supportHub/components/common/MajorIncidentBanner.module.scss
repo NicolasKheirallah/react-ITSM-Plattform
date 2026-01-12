@@ -1,0 +1,84 @@
+.banner {
+  padding: 12px 20px;
+  background: linear-gradient(90deg, var(--mim-red-dark), var(--mim-red));
+  color: var(--mim-white);
+  border-radius: 8px;
+  margin-bottom: 16px;
+  animation: pulse 2s infinite;
+}
+
+.iconPulse {
+  font-size: 28px;
+  animation: pulse 1s infinite;
+}
+
+.title {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.2);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.detailsLink {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.detailsLink:hover {
+  color: #ffffff;
+}
+
+.centerDetails {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .centerDetails {
+    display: flex;
+  }
+}
+
+.smallLabel {
+  opacity: 0.8;
+}
+
+.strongValue {
+  font-weight: 600;
+}
+
+.timer {
+  font-family: monospace;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 4px 12px;
+  border-radius: 4px;
+}
+
+.actionButton {
+  color: #ffffff;
+}
+
+.actionButton:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+

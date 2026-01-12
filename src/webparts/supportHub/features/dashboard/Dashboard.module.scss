@@ -1,0 +1,45 @@
+.dashboardRoot {
+  padding: 24px;
+  height: 100%;
+  overflow: auto;
+  background: linear-gradient(180deg, #faf9f8 0%, #f3f2f1 100%);
+}
+
+.loadingContainer {
+  height: 100%;
+  min-height: 400px;
+}
+
+.headerTitle {
+  font-weight: 600;
+  font-size: 24px;
+  color: #201f1e;
+}
+
+.headerSubtitle {
+  color: #605e5c;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.overviewSection {
+  padding-top: 20px;
+}
+
+.chartsRow {
+  min-height: 350px;
+}
+
+.chartItem {
+  min-width: 320px;
+  flex: 1;
+}
+
+.recentTitle {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #201f1e;
+}
+
+

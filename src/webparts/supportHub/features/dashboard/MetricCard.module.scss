@@ -1,0 +1,123 @@
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  min-width: 200px;
+  flex: 1;
+  border-left: 4px solid #0078d4;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  border-left-width: 4px;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  color: #605e5c;
+  font-weight: 500;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.value {
+  font-weight: 700;
+  font-size: 32px;
+  color: #201f1e;
+  line-height: 1.2;
+}
+
+.iconBubble {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: rgba(0, 120, 212, 0.12);
+  color: #0078d4;
+  transition: all 0.2s ease;
+}
+
+.tonePrimary {
+  border-left-color: #0078d4;
+}
+
+.tonePrimary .iconBubble {
+  background-color: rgba(0, 120, 212, 0.12);
+  color: #0078d4;
+}
+
+.toneWarning {
+  border-left-color: #ff8c00;
+}
+
+.toneWarning .iconBubble {
+  background-color: rgba(255, 140, 0, 0.12);
+  color: #ff8c00;
+}
+
+.toneDanger {
+  border-left-color: #d13438;
+}
+
+.toneDanger .iconBubble {
+  background-color: rgba(209, 52, 56, 0.12);
+  color: #d13438;
+}
+
+.toneSuccess {
+  border-left-color: #107c10;
+}
+
+.toneSuccess .iconBubble {
+  background-color: rgba(16, 124, 16, 0.12);
+  color: #107c10;
+}
+
+.toneNeutral {
+  border-left-color: #605e5c;
+}
+
+.toneNeutral .iconBubble {
+  background-color: rgba(96, 94, 92, 0.12);
+  color: #605e5c;
+}
+
+.trendRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.trendValue {
+  color: #605e5c;
+  font-size: 12px;
+}
+
+.trendUp {
+  color: #107c10;
+  font-size: 12px;
+}
+
+.trendDown {
+  color: #d13438;
+  font-size: 12px;
+}
+
+.trendNeutral {
+  color: #605e5c;
+  font-size: 12px;
+}
+
+

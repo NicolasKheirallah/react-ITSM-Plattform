@@ -1,0 +1,59 @@
+.container {
+  height: 100%;
+  background-color: #faf9f8;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  padding: 0 16px 16px 16px;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.brandBar {
+  background: linear-gradient(90deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+  color: var(--brand-text);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brandLogo {
+  object-fit: contain;
+}
+
+.brandIcon {
+  color: var(--brand-text);
+}
+
+.brandName {
+  color: var(--brand-text);
+  font-weight: 600;
+}
+
+.commandBar {
+  padding: 0 8px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #edebe9;
+}
+
+.tabs {
+  background-color: #ffffff;
+  border-bottom: 1px solid #edebe9;
+  padding-left: 16px;
+}
+
+.banner {
+  border-radius: 0;
+}
+
+.bannerLink {
+  color: inherit;
+  text-decoration: underline;
+}
+
+

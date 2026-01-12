@@ -1,0 +1,676 @@
+.panelRoot {
+  --supporthub-theme-primary: #0078d4;
+  --supporthub-theme-lighter: #deecf9;
+  --supporthub-neutral-light: #edebe9;
+  --supporthub-neutral-lighter: #f3f2f1;
+  --supporthub-neutral-secondary: #605e5c;
+  --supporthub-red-dark: #a4262c;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #605e5c;
+}
+
+.value {
+  display: block;
+  font-size: 14px;
+  color: #323130;
+}
+
+.valueMuted {
+  font-style: italic;
+  color: #605e5c;
+}
+
+.detailColumn {
+  min-width: 220px;
+  flex: 1 1 220px;
+}
+
+.detailItem {
+  margin-bottom: 8px;
+}
+
+.subjectTitle {
+  font-weight: 600;
+}
+
+.descriptionValue {
+  white-space: pre-wrap;
+}
+
+.dropdownCompact {
+  width: 200px;
+}
+
+.priorityDropdown {
+  width: 150px;
+}
+
+.categoryDropdown {
+  flex: 1;
+}
+
+.templateButton {
+  align-self: flex-start;
+}
+
+.mimBanner {
+  padding: 8px 16px;
+  background-color: var(--supporthub-neutral-lighter);
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.mimIcon {
+  color: var(--supporthub-red-dark);
+}
+
+.tabSection {
+  margin-top: 16px;
+}
+
+.requestMuted {
+  color: #605e5c;
+}
+
+.activityEmpty {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.activityCard {
+  padding: 12px;
+  background-color: #f3f2f1;
+  border-radius: 4px;
+}
+
+.activityCardWorkNote {
+  background-color: #fff4ce;
+  border-left: 3px solid #ffb900;
+}
+
+.activityTimestamp {
+  color: #605e5c;
+}
+
+.activityContent {
+  margin-top: 8px;
+  white-space: pre-wrap;
+}
+
+.similarBlock {
+  padding: 16px;
+  background-color: #f0f4f8;
+  border-radius: 4px;
+}
+
+.similarHeader {
+  margin-bottom: 12px;
+}
+
+.similarIcon {
+  color: var(--supporthub-theme-primary);
+}
+
+.similarTitle {
+  font-weight: 600;
+}
+
+.similarCard {
+  padding: 8px;
+  background-color: #ffffff;
+  border-radius: 4px;
+  border: 1px solid var(--supporthub-neutral-light);
+  cursor: pointer;
+}
+
+.similarMatchBadge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 10px;
+  background-color: var(--supporthub-theme-lighter);
+}
+
+.similarSubject {
+  margin: 4px 0;
+}
+
+.similarReason {
+  color: var(--supporthub-neutral-secondary);
+}
+
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-border-hover: #c7c7c7;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-warning: #ffaa44;
+$color-error: #d13438;
+$color-purple: #5c2d91;
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.formSection {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.formSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid $color-border;
+}
+
+.formSectionIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+
+  &.details { background: rgba($color-brand, 0.1); color: $color-brand; }
+  &.description { background: rgba($color-purple, 0.1); color: $color-purple; }
+  &.priority { background: rgba($color-warning, 0.1); color: darken($color-warning, 15%); }
+  &.category { background: rgba($color-success, 0.1); color: $color-success; }
+  &.assignment { background: rgba($color-text-secondary, 0.1); color: $color-text-secondary; }
+}
+
+.formSectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.formSectionSubtitle {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.typeSelector {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.typeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  background: $color-background;
+  border: 2px solid $color-border;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: $color-border-hover;
+    background: $color-background-subtle;
+  }
+
+  &.typeCardSelected {
+    border-color: $color-brand;
+    background: rgba($color-brand, 0.04);
+
+    .typeCardIcon {
+      background: $color-brand;
+      color: white;
+    }
+  }
+}
+
+.typeCardIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  background: $color-background-subtle;
+  color: $color-text-secondary;
+  transition: all 0.15s ease;
+}
+
+.typeCardLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.typeCardDescription {
+  font-size: 12px;
+  color: $color-text-secondary;
+  text-align: center;
+}
+
+.prioritySelector {
+  display: flex;
+  gap: 8px;
+}
+
+.priorityOption {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 8px;
+  background: $color-background;
+  border: 2px solid $color-border;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-color: $color-border-hover;
+  }
+
+  &.priorityCritical {
+    &.prioritySelected, &:hover {
+      border-color: $color-error;
+      background: rgba($color-error, 0.04);
+    }
+    .priorityDot { background: $color-error; }
+  }
+
+  &.priorityHigh {
+    &.prioritySelected, &:hover {
+      border-color: #ff8c00;
+      background: rgba(#ff8c00, 0.04);
+    }
+    .priorityDot { background: #ff8c00; }
+  }
+
+  &.priorityMedium {
+    &.prioritySelected, &:hover {
+      border-color: $color-warning;
+      background: rgba($color-warning, 0.04);
+    }
+    .priorityDot { background: $color-warning; }
+  }
+
+  &.priorityLow {
+    &.prioritySelected, &:hover {
+      border-color: $color-text-tertiary;
+      background: rgba($color-text-tertiary, 0.04);
+    }
+    .priorityDot { background: $color-text-tertiary; }
+  }
+}
+
+.priorityDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: $color-text-tertiary;
+}
+
+.priorityLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.prioritySelected {
+  box-shadow: 0 0 0 2px rgba($color-brand, 0.2);
+}
+
+.fieldWrapper {
+  position: relative;
+}
+
+.fieldWithIcon {
+  position: relative;
+
+  :global(.ms-TextField-fieldGroup) {
+    padding-left: 36px;
+  }
+}
+
+.fieldIcon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: $color-text-tertiary;
+  font-size: 14px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.fieldIconLabel {
+  top: calc(50% + 10px);
+}
+
+.descriptionWrapper {
+  position: relative;
+}
+
+.descriptionField {
+  :global(.ms-TextField-fieldGroup) {
+    border-radius: 8px;
+    min-height: 120px;
+  }
+}
+
+.characterCount {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 11px;
+  color: $color-text-tertiary;
+
+  &.characterCountWarning {
+    color: $color-warning;
+  }
+
+  &.characterCountError {
+    color: $color-error;
+  }
+}
+
+.categoryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.categoryChip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 12px;
+  background: $color-background-subtle;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  i {
+    font-size: 14px;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-border;
+  }
+
+  &.categoryChipSelected {
+    background: rgba($color-brand, 0.1);
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.formActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 16px;
+  border-top: 1px solid $color-border;
+}
+
+.formActionsLeft {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.formActionsRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.browseTemplatesBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: $color-background-subtle;
+  border: 1px dashed $color-border;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin-bottom: 16px;
+
+  i {
+    font-size: 16px;
+    color: $color-brand;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.formRow {
+  display: flex;
+  gap: 16px;
+
+  > * {
+    flex: 1;
+  }
+}
+
+.fieldLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 6px;
+
+  .requiredStar {
+    color: $color-error;
+  }
+}
+
+.fieldError {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: $color-error;
+  margin-top: 4px;
+
+  i {
+    font-size: 12px;
+  }
+}
+
+.successPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 48px;
+  text-align: center;
+}
+
+.successIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba($color-success, 0.1) 0%, rgba($color-success, 0.2) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+
+  i {
+    font-size: 40px;
+    color: $color-success;
+  }
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 8px;
+}
+
+.successMessage {
+  font-size: 14px;
+  color: $color-text-secondary;
+  margin-bottom: 24px;
+  max-width: 320px;
+}
+
+.successTicketNumber {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 24px;
+  background: $color-background-subtle;
+  border-radius: 12px;
+  margin-bottom: 32px;
+
+  i {
+    font-size: 24px;
+    color: $color-brand;
+  }
+
+  span {
+    font-size: 20px;
+    font-weight: 700;
+    color: $color-text-primary;
+  }
+}
+
+.successActions {
+  display: flex;
+  gap: 12px;
+}
+
+.panelRoot {
+  --supporthub-theme-primary: $color-brand;
+  --supporthub-theme-lighter: #deecf9;
+  --supporthub-neutral-light: $color-border;
+  --supporthub-neutral-lighter: $color-background-subtle;
+  --supporthub-neutral-secondary: $color-text-secondary;
+  --supporthub-red-dark: $color-error;
+}
+
+.templateIndicator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba($color-brand, 0.08) 0%, rgba($color-brand, 0.04) 100%);
+  border: 1px solid rgba($color-brand, 0.2);
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.templateIndicatorIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-brand;
+  color: #ffffff;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.templateIndicatorContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.templateIndicatorLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $color-text-tertiary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.templateIndicatorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.templateIndicatorCategory {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.templateChangeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+
+  i {
+    font-size: 12px;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+

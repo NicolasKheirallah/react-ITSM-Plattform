@@ -1,0 +1,141 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+$color-brand: #0078d4;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+
+.container {
+  padding: 0;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.secondaryText {
+  color: $color-text-secondary;
+}
+
+.templateList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.templateRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  margin-bottom: 0;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  position: relative;
+
+  &:hover {
+    border-color: darken($color-border, 10%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+}
+
+.templateIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+}
+
+.templateContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.templateName {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.templateMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: $color-text-secondary;
+  
+  i {
+    font-size: 12px;
+    color: $color-text-tertiary;
+  }
+}
+
+.disabledRow {
+  opacity: 0.7;
+  background: $color-background-subtle;
+  
+  .templateIcon {
+    filter: grayscale(1);
+    opacity: 0.6;
+  }
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px 24px;
+  color: #605e5c;
+  background: $color-background-subtle;
+  border: 1px dashed $color-border;
+  border-radius: 8px;
+}
+
+.emptyStateIcon {
+  font-size: 48px;
+  color: #a19f9d;
+  margin-bottom: 16px;
+}
+
+.emptyStateTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 8px;
+}
+
+.emptyStateMessage {
+  font-size: 14px;
+  color: #605e5c;
+  margin-bottom: 16px;
+}
+
+.description {
+  color: $color-text-secondary;
+}
+
+

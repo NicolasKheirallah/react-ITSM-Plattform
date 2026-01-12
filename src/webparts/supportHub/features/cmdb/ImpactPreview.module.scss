@@ -1,0 +1,67 @@
+.container {
+  padding: 16px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionHeader {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.emptyText {
+  color: #605e5c;
+  font-style: italic;
+  padding: 8px 0;
+}
+
+.headerIcon {
+  color: #ff8c00;
+}
+
+.headerTitle {
+  font-weight: 600;
+}
+
+.summaryIcon {
+  margin-right: 4px;
+}
+
+.countBadge {
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-left: 8px;
+}
+
+.countGreen {
+  background-color: rgba(16, 124, 16, 0.12);
+  color: #107c10;
+}
+
+.countRed {
+  background-color: rgba(209, 52, 56, 0.12);
+  color: #d13438;
+}
+
+.countOrange {
+  background-color: rgba(255, 140, 0, 0.16);
+  color: #ff8c00;
+}
+
+.metaText {
+  color: #605e5c;
+}
+
+.upstreamIcon {
+  color: #0078d4;
+}
+
+.downstreamIcon {
+  color: #ff8c00;
+}
+
+

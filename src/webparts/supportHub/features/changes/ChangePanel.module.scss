@@ -1,0 +1,102 @@
+.panelRoot :global(.ms-Panel-scrollableContent) {
+  height: 100%;
+}
+
+.panelRoot :global(.ms-Panel-content) {
+  padding: 0;
+}
+
+.panelHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid #edebe9;
+  background-color: #faf9f8;
+  width: 100%;
+}
+
+.panelContent {
+  padding: 24px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.headerNumber {
+  color: #605e5c;
+}
+
+.headerTitle {
+  font-weight: 600;
+}
+
+.headerMeta {
+  color: #605e5c;
+}
+
+.messageBar {
+  margin: 16px;
+}
+
+.approvalItem {
+  padding: 12px;
+  background-color: #faf9f8;
+  border-radius: 4px;
+}
+
+.approvalContent {
+  flex: 1;
+}
+
+.approvalMeta {
+  color: #605e5c;
+}
+
+.approvalEmpty {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.fieldLabel {
+  font-weight: 400;
+  color: #605e5c;
+  font-size: 12px;
+}
+
+.fieldValue {
+  color: #323130;
+}
+
+.fieldValueMultiline {
+  white-space: pre-wrap;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.statusApproved {
+  background-color: rgba(16, 124, 16, 0.12);
+  color: #107c10;
+}
+
+.statusRejected {
+  background-color: rgba(164, 38, 44, 0.12);
+  color: #a4262c;
+}
+
+.statusPending {
+  background-color: rgba(255, 140, 0, 0.16);
+  color: #ff8c00;
+}
+
+.personaEmpty {
+  color: #605e5c;
+  font-style: italic;
+  font-size: 12px;
+}
+
+

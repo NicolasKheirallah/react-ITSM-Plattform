@@ -1,0 +1,282 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-error: #d13438;
+
+.templateSettings {
+  padding: 0 20px 20px 20px;
+}
+
+.header {
+  margin-bottom: 24px;
+  padding: 0 8px;
+}
+
+.boldText {
+  font-weight: 600;
+}
+
+.filterTabs {
+  display: flex;
+  gap: 4px;
+  padding: 0 8px 12px 8px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filterTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #616161;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #f5f5f5;
+    color: #242424;
+  }
+}
+
+.filterTabActive {
+  background: #e8f4fd;
+  color: #0078d4;
+
+  &:hover {
+    background: #deecf9;
+    color: #0078d4;
+  }
+
+  .filterCount {
+    background: #0078d4;
+    color: #ffffff;
+  }
+}
+
+.filterCount {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #f0f0f0;
+  color: #616161;
+  min-width: 20px;
+  text-align: center;
+}
+
+.templateList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 8px 8px 8px;
+
+  &::before {
+    content: '';
+    width: 3px;
+    height: 16px;
+    background: $color-brand;
+    border-radius: 2px;
+  }
+}
+
+.templateRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  margin-bottom: 0;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  cursor: pointer;
+  position: relative;
+
+  &:hover {
+    border-color: darken($color-border, 10%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+
+    .hoverActions {
+      opacity: 1;
+    }
+  }
+}
+
+.templateIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+}
+
+.templateContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.templateName {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.templateMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: $color-text-secondary;
+  
+  i {
+    font-size: 12px;
+    color: $color-text-tertiary;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+
+  &.active {
+    background: rgba($color-success, 0.1);
+    color: darken($color-success, 5%);
+  }
+
+  &.inactive {
+    background: $color-background-subtle;
+    color: $color-text-tertiary;
+  }
+  
+  &.priority {
+    background: #f3f2f1;
+    color: $color-text-primary;
+    font-weight: 600;
+  }
+}
+
+.hoverActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: 0 16px;
+  background: linear-gradient(90deg, transparent 0%, #ffffff 20%);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 140px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+.actionBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+
+  &:hover {
+    background: #f3f2f1;
+    color: #0078d4;
+  }
+  
+  i {
+    font-size: 14px;
+    color: #616161;
+  }
+}
+
+.deleteBtn:hover {
+  background: rgba($color-error, 0.1);
+  i { color: $color-error; }
+}
+
+.deleteConfirmButton {
+   background-color: $color-error;
+   border-color: $color-error;
+
+   &:hover {
+     background-color: darken($color-error, 10%);
+     border-color: darken($color-error, 10%);
+   }
+}
+
+.emptyState {
+  text-align: center;
+  padding: 40px 24px;
+  color: #605e5c;
+}
+
+.emptyStateIcon {
+  font-size: 48px;
+  color: #a19f9d;
+  margin-bottom: 16px;
+}
+
+.emptyStateTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #323130;
+  margin-bottom: 8px;
+}
+
+.emptyStateMessage {
+  font-size: 14px;
+  color: #605e5c;
+  margin-bottom: 16px;
+}
+
+

@@ -1,0 +1,211 @@
+@import '../../styles/fluent2-tokens.scss';
+
+.tooltipHost {
+  display: inline-flex;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacingHorizontalXS);
+  padding: var(--spacingVerticalXS) var(--spacingHorizontalS);
+  border-radius: var(--borderRadiusMedium);
+  background-color: transparent;
+  border: var(--strokeWidthThin) solid transparent;
+  cursor: default;
+  user-select: none;
+  font-family: var(--fontFamilyBase);
+  transition: background-color var(--durationFast) var(--curveEasyEase),
+              border-color var(--durationFast) var(--curveEasyEase);
+}
+
+.badgeIcon {
+  color: currentColor;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badgeIconSmall {
+  font-size: var(--fontSizeBase100);
+}
+
+.badgeIconMedium {
+  font-size: var(--fontSizeBase200);
+}
+
+.badgeIconLarge {
+  font-size: var(--fontSizeBase300);
+}
+
+.badgeLabel {
+  font-size: var(--fontSizeBase200);
+  font-weight: var(--fontWeightSemibold);
+  line-height: var(--lineHeightBase200);
+  color: currentColor;
+}
+
+.badgeSmall {
+  padding: var(--spacingVerticalXXS) var(--spacingHorizontalXS);
+  gap: var(--spacingHorizontalXXS);
+  border-radius: var(--borderRadiusSmall);
+}
+
+.badgeMedium {
+  padding: var(--spacingVerticalXS) var(--spacingHorizontalS);
+  gap: var(--spacingHorizontalXS);
+}
+
+.badgeLarge {
+  padding: var(--spacingVerticalSNudge) var(--spacingHorizontalMNudge);
+  gap: var(--spacingHorizontalXS);
+}
+
+.priorityCritical {
+  color: var(--colorStatusDangerForeground1);
+  background-color: var(--colorStatusDangerBackground1);
+  border-color: var(--colorStatusDangerBorder1);
+}
+
+.priorityHigh {
+  color: var(--colorPaletteOrangeForeground1);
+  background-color: var(--colorPaletteOrangeBackground1);
+  border-color: var(--colorPaletteOrangeBorder1);
+}
+
+.priorityMedium {
+  color: var(--colorPaletteYellowForeground1);
+  background-color: var(--colorPaletteYellowBackground1);
+  border-color: var(--colorPaletteYellowBorder1);
+}
+
+.priorityLow {
+  color: var(--colorStatusSuccessForeground1);
+  background-color: var(--colorStatusSuccessBackground1);
+  border-color: var(--colorStatusSuccessBorder1);
+}
+
+.priorityUnknown {
+  color: var(--colorNeutralForeground3);
+  background-color: var(--colorNeutralBackground3);
+  border-color: var(--colorNeutralStroke2);
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacingVerticalXXS) var(--spacingHorizontalS);
+  border-radius: var(--borderRadiusCircular);
+  font-family: var(--fontFamilyBase);
+  font-size: var(--fontSizeBase100);
+  font-weight: var(--fontWeightSemibold);
+  line-height: var(--lineHeightBase100);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition: all var(--durationFast) var(--curveEasyEase);
+}
+
+.statusSmall {
+  padding: var(--spacingVerticalXXS) var(--spacingHorizontalSNudge);
+  font-size: 9px;
+  letter-spacing: 0.03em;
+}
+
+.statusMedium {
+  padding: var(--spacingVerticalXXS) var(--spacingHorizontalS);
+  font-size: var(--fontSizeBase100);
+}
+
+.statusLarge {
+  padding: var(--spacingVerticalXS) var(--spacingHorizontalM);
+  font-size: var(--fontSizeBase200);
+}
+
+.statusDefault {
+  background-color: var(--colorNeutralBackground3);
+  color: var(--colorNeutralForeground2);
+}
+
+.statusNew {
+  background-color: var(--colorPaletteBlueBackground2);
+  color: var(--colorPaletteBlueForeground2);
+}
+
+.statusInProgress {
+  background-color: var(--colorPaletteTealBackground2);
+  color: var(--colorPaletteTealForeground2);
+}
+
+.statusOnHold {
+  background-color: var(--colorPaletteOrangeBackground2);
+  color: var(--colorPaletteOrangeForeground2);
+}
+
+.statusWaitingForCustomer {
+  background-color: var(--colorPalettePurpleBackground2);
+  color: var(--colorPalettePurpleForeground2);
+}
+
+.statusResolved {
+  background-color: var(--colorPaletteGreenBackground2);
+  color: var(--colorPaletteGreenForeground2);
+}
+
+.statusClosed {
+  background-color: var(--colorNeutralBackground5);
+  color: var(--colorNeutralForeground3);
+}
+
+.statusCancelled {
+  background-color: var(--colorNeutralBackground4);
+  color: var(--colorNeutralForeground4);
+}
+
+.changeDraft {
+  background-color: var(--colorNeutralBackground4);
+  color: var(--colorNeutralForeground2);
+}
+
+.changePendingApproval {
+  background-color: var(--colorStatusWarningBackground2);
+  color: var(--colorStatusWarningForeground2);
+}
+
+.changeApproved {
+  background-color: var(--colorStatusSuccessBackground2);
+  color: var(--colorStatusSuccessForeground2);
+}
+
+.changeRejected {
+  background-color: var(--colorStatusDangerBackground2);
+  color: var(--colorStatusDangerForeground2);
+}
+
+.changeScheduled {
+  background-color: var(--colorPaletteBlueBackground2);
+  color: var(--colorPaletteBlueForeground2);
+}
+
+.changeInProgress {
+  background-color: var(--colorPaletteTealBackground2);
+  color: var(--colorPaletteTealForeground2);
+}
+
+.changeCompleted {
+  background-color: var(--colorStatusSuccessBackground2);
+  color: var(--colorStatusSuccessForeground2);
+}
+
+.changeFailed {
+  background-color: var(--colorStatusDangerBackground2);
+  color: var(--colorStatusDangerForeground2);
+}
+
+.changeCancelled {
+  background-color: var(--colorNeutralBackground4);
+  color: var(--colorNeutralForeground4);
+}
+
+

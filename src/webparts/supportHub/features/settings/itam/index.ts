@@ -1,0 +1,1 @@
+export { ITAMSettings } from "./ITAMSettings";

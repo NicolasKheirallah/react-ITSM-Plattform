@@ -1,0 +1,443 @@
+
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-border-hover: #c7c7c7;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-warning: #ffaa44;
+$color-error: #d13438;
+$color-purple: #5c2d91;
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.errorBanner {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.typeIndicator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba($color-brand, 0.08) 0%, rgba($color-brand, 0.04) 100%);
+  border: 1px solid rgba($color-brand, 0.2);
+  border-radius: 12px;
+  margin-bottom: 4px;
+}
+
+.typeIndicatorIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-brand;
+  color: #ffffff;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.typeIndicatorContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.typeIndicatorLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $color-text-tertiary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.typeIndicatorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.typeIndicatorDescription {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.typeChangeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+
+  i {
+    font-size: 12px;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.formSection {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.formSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid $color-border;
+}
+
+.formSectionIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+
+  &.identification { background: rgba($color-brand, 0.1); color: $color-brand; }
+  &.status { background: rgba($color-success, 0.1); color: $color-success; }
+  &.assignment { background: rgba($color-purple, 0.1); color: $color-purple; }
+  &.financial { background: rgba(#107c10, 0.1); color: #107c10; }
+  &.technical { background: rgba($color-text-secondary, 0.1); color: $color-text-secondary; }
+  &.notes { background: rgba($color-warning, 0.1); color: darken($color-warning, 15%); }
+}
+
+.formSectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.formSectionSubtitle {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statusSelector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.statusOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  background: $color-background-subtle;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 80px;
+  flex: 1;
+
+  &:hover {
+    background: var(--status-bg);
+    border-color: var(--status-color);
+  }
+
+  &.statusSelected {
+    background: var(--status-bg);
+    border-color: var(--status-color);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.statusIcon {
+  font-size: 18px;
+  color: var(--status-color);
+}
+
+.statusLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $color-text-primary;
+  text-align: center;
+}
+
+.fieldLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 6px;
+}
+
+.fieldError {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: $color-error;
+  margin-top: 4px;
+
+  i {
+    font-size: 12px;
+  }
+}
+
+.infoBar {
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.notesWrapper {
+  position: relative;
+  margin-top: 16px;
+}
+
+.characterCount {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 11px;
+  color: $color-text-tertiary;
+}
+
+.actionRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid $color-border;
+  margin-top: 8px;
+  position: sticky;
+  bottom: 0;
+  background: $color-background;
+  padding-bottom: 8px;
+}
+
+.tabContainer {
+  padding-top: 16px;
+  min-height: 400px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba($color-border, 0.5);
+}
+
+.fieldGroup {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fieldGroupFull {
+  margin-bottom: 16px;
+}
+
+.formField {
+  :global(.ms-TextField-fieldGroup) {
+    border-radius: 8px;
+    border-color: $color-border;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+    &:hover {
+      border-color: darken($color-border, 10%);
+    }
+
+    &:focus-within {
+      border-color: $color-brand;
+      box-shadow: 0 0 0 1px $color-brand;
+    }
+  }
+
+  :global(.ms-Dropdown-title) {
+    border-radius: 8px;
+    border-color: $color-border;
+  }
+
+  :global(.ms-Label) {
+    font-weight: 500;
+    color: $color-text-primary;
+    margin-bottom: 4px;
+  }
+}
+
+.readonlyField {
+  background-color: $color-background-subtle;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba($color-border, 0.5);
+
+  :global(.ms-Label) {
+    font-size: 12px;
+    color: $color-text-secondary;
+    margin-bottom: 4px;
+  }
+
+  .fieldValue {
+    font-size: 14px;
+    color: $color-text-primary;
+    font-weight: 500;
+  }
+}
+
+.peoplePicker {
+  :global(.ms-BasePicker-text) {
+    border-radius: 8px;
+    min-height: 32px;
+  }
+}
+
+.datePicker {
+  :global(.ms-TextField-fieldGroup) {
+    border-radius: 8px;
+  }
+}
+
+.notesField {
+  :global(.ms-TextField-field) {
+    min-height: 120px;
+    resize: vertical;
+  }
+}
+
+.required {
+  &::after {
+    content: " *";
+    color: $color-error;
+  }
+}
+
+.errorField {
+  :global(.ms-TextField-fieldGroup) {
+    border-color: $color-error !important;
+  }
+}
+
+.infoCard {
+  background-color: $color-background-subtle;
+  border: 1px solid rgba($color-border, 0.5);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+
+  .infoTitle {
+    font-size: 13px;
+    font-weight: 600;
+    color: $color-text-primary;
+    margin-bottom: 8px;
+  }
+
+  .infoValue {
+    font-size: 20px;
+    font-weight: 700;
+    color: $color-brand;
+  }
+
+  .infoMeta {
+    font-size: 12px;
+    color: $color-text-secondary;
+    margin-top: 4px;
+  }
+}
+
+.loadingOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.statusIndicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  background-color: $color-background-subtle;
+  color: $color-text-secondary;
+
+  &.inStock {
+    background-color: #deecf9;
+    color: $color-brand;
+  }
+
+  &.assigned {
+    background-color: #f3e5f5;
+    color: $color-purple;
+  }
+
+  &.retired {
+    background-color: $color-background-subtle;
+    color: $color-text-secondary;
+  }
+}
+
+

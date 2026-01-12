@@ -1,0 +1,345 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-border-hover: #c7c7c7;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-warning: #ffaa44;
+$color-error: #d13438;
+$color-purple: #5c2d91;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.sectionCard {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 24px;
+  border-bottom: 1px solid $color-border;
+}
+
+.sectionIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+
+  &.hours {
+    background: rgba($color-brand, 0.1);
+    color: $color-brand;
+  }
+
+  &.branding {
+    background: rgba($color-purple, 0.1);
+    color: $color-purple;
+  }
+
+  &.sla {
+    background: rgba($color-warning, 0.1);
+    color: darken($color-warning, 15%);
+  }
+
+  &.portal {
+    background: rgba($color-success, 0.1);
+    color: $color-success;
+  }
+}
+
+.sectionTitle {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.titleText {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  line-height: 1.3;
+}
+
+.descriptionText {
+  font-size: 13px;
+  color: $color-text-secondary;
+  line-height: 1.4;
+}
+
+.sectionContent {
+  padding: 24px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  align-items: flex-start;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.settingRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.helperText {
+  font-size: 12px;
+  color: $color-text-secondary;
+  line-height: 1.4;
+}
+
+.timeField {
+  max-width: 150px;
+}
+
+.brandNameField {
+  min-width: 260px;
+}
+
+.daysSelector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.dayOption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: $color-background-subtle;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-size: 13px;
+  font-weight: 600;
+  color: $color-text-secondary;
+  min-width: 100px;
+  flex: 1;
+
+  &:hover {
+    background: rgba($color-brand, 0.05);
+    border-color: rgba($color-brand, 0.3);
+  }
+
+  &.daySelected {
+    background: rgba($color-brand, 0.1);
+    border-color: $color-brand;
+    color: $color-brand;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.urlFieldContainer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  flex: 1;
+}
+
+.logoPreviewCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  margin-top: 8px;
+
+  img {
+    max-width: 120px;
+    max-height: 50px;
+    object-fit: contain;
+  }
+}
+
+.colorPreviewGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.colorPreviewBox {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.colorPreviewLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: $color-text-secondary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.colorPreviewSwatch {
+  height: 60px;
+  border-radius: 8px;
+  border: 1px solid $color-border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.bannerPreview {
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.bannerPreviewContent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.5;
+
+  &.bannerInfo {
+    background: rgba($color-brand, 0.1);
+    border: 1px solid rgba($color-brand, 0.2);
+    color: $color-text-primary;
+  }
+
+  &.bannerSuccess {
+    background: rgba($color-success, 0.1);
+    border: 1px solid rgba($color-success, 0.2);
+    color: $color-text-primary;
+  }
+
+  &.bannerWarning {
+    background: rgba($color-warning, 0.1);
+    border: 1px solid rgba($color-warning, 0.2);
+    color: $color-text-primary;
+  }
+
+  &.bannerError {
+    background: rgba($color-error, 0.1);
+    border: 1px solid rgba($color-error, 0.2);
+    color: $color-text-primary;
+  }
+
+  i {
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+}
+
+.slaThresholdControl {
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+}
+
+.slaThresholdHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.slaThresholdValue {
+  font-size: 24px;
+  font-weight: 700;
+  color: $color-brand;
+  letter-spacing: -0.5px;
+}
+
+.slaVisualBar {
+  height: 40px;
+  background: linear-gradient(to right, $color-success 0%, $color-warning 70%, $color-error 90%);
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  margin: 16px 0;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+    left: var(--threshold-position);
+    transition: left 0.3s ease;
+  }
+}
+
+.slaLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: $color-text-secondary;
+  font-weight: 600;
+}
+
+.bannerStyle {
+  width: 200px;
+}
+
+.logoPreview {
+  object-fit: contain;
+  border: 1px solid $color-border;
+  padding: 8px;
+  border-radius: 8px;
+  background: white;
+}
+
+

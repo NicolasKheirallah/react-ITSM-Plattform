@@ -1,0 +1,158 @@
+[
+  {
+    "Title": "VPN access not working",
+    "Description": "User reports VPN connection fails with error 720. Tried restarting the client but issue persists.",
+    "Status": "new",
+    "Priority": "high",
+    "Category": "Network",
+    "Subcategory": "VPN",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1001",
+    "AssignmentGroupId": "GRP-NOC"
+  },
+  {
+    "Title": "Email delivery delayed",
+    "Description": "Outbound mail to external recipients delayed by 20 minutes. Internal mail working fine.",
+    "Status": "in_progress",
+    "Priority": "medium",
+    "Category": "Messaging",
+    "Subcategory": "Exchange",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1002",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "Request new laptop",
+    "Description": "New hire in Engineering needs a standard developer laptop with 32GB RAM.",
+    "Status": "new",
+    "Priority": "low",
+    "Category": "Hardware",
+    "Subcategory": "Laptop",
+    "TicketType": "request",
+    "TicketNumber": "REQ-2001",
+    "AssignmentGroupId": "GRP-WKS",
+    "ServiceCatalogItemId": "SC-001"
+  },
+  {
+    "Title": "Password reset",
+    "Description": "User cannot access Outlook after password change. Getting credential prompt error.",
+    "Status": "resolved",
+    "Priority": "low",
+    "Category": "Identity",
+    "Subcategory": "Password",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1003",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "SharePoint site access request",
+    "Description": "Need contributor access to Project Alpha SharePoint site for quarterly review documents.",
+    "Status": "waiting_for_customer",
+    "Priority": "medium",
+    "Category": "Collaboration",
+    "Subcategory": "SharePoint",
+    "TicketType": "request",
+    "TicketNumber": "REQ-2002",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "Teams audio not working",
+    "Description": "User cannot hear audio in Teams meetings. Tested with other apps and audio works fine.",
+    "Status": "new",
+    "Priority": "medium",
+    "Category": "Collaboration",
+    "Subcategory": "Teams",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1004",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "Wi-Fi performance degraded at HQ",
+    "Description": "Multiple users on floor 3 report slow wireless connectivity since this morning.",
+    "Status": "in_progress",
+    "Priority": "high",
+    "Category": "Network",
+    "Subcategory": "Wi-Fi",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1005",
+    "AssignmentGroupId": "GRP-NOC"
+  },
+  {
+    "Title": "Request new mobile phone",
+    "Description": "New Sales Director needs a corporate mobile device with international roaming.",
+    "Status": "new",
+    "Priority": "low",
+    "Category": "Hardware",
+    "Subcategory": "Mobile",
+    "TicketType": "request",
+    "TicketNumber": "REQ-2003",
+    "AssignmentGroupId": "GRP-WKS",
+    "ServiceCatalogItemId": "SC-004"
+  },
+  {
+    "Title": "MFA enrollment assistance",
+    "Description": "User needs help setting up Microsoft Authenticator on a new iPhone 15.",
+    "Status": "resolved",
+    "Priority": "low",
+    "Category": "Identity",
+    "Subcategory": "MFA",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1006",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "Printer not working - Floor 2",
+    "Description": "Shared printer PRN-8001 shows offline. Multiple users affected. Last worked yesterday.",
+    "Status": "new",
+    "Priority": "medium",
+    "Category": "Hardware",
+    "Subcategory": "Printer",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1007",
+    "AssignmentGroupId": "GRP-WKS"
+  },
+  {
+    "Title": "Request Microsoft Visio license",
+    "Description": "Need Visio Professional for creating architecture diagrams for cloud migration project.",
+    "Status": "pending_approval",
+    "Priority": "low",
+    "Category": "Software",
+    "Subcategory": "License",
+    "TicketType": "request",
+    "TicketNumber": "REQ-2004",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "Laptop running slow",
+    "Description": "Surface Laptop 5 taking 5+ minutes to boot. Applications freeze frequently. Need performance check.",
+    "Status": "in_progress",
+    "Priority": "medium",
+    "Category": "Hardware",
+    "Subcategory": "Performance",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1008",
+    "AssignmentGroupId": "GRP-WKS"
+  },
+  {
+    "Title": "OneDrive sync issues",
+    "Description": "OneDrive shows sync pending for over 24 hours. Files not uploading to cloud.",
+    "Status": "new",
+    "Priority": "medium",
+    "Category": "Collaboration",
+    "Subcategory": "OneDrive",
+    "TicketType": "incident",
+    "TicketNumber": "INC-1009",
+    "AssignmentGroupId": "GRP-SD"
+  },
+  {
+    "Title": "New contractor laptop setup",
+    "Description": "Need a laptop configured with standard dev tools for contractor starting Monday.",
+    "Status": "in_progress",
+    "Priority": "high",
+    "Category": "Hardware",
+    "Subcategory": "New Setup",
+    "TicketType": "request",
+    "TicketNumber": "REQ-2005",
+    "AssignmentGroupId": "GRP-WKS"
+  }
+]

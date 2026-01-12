@@ -1,0 +1,129 @@
+[
+  {
+    "AssetTag": "LAP-1001",
+    "Action": "Created",
+    "ChangeDate": "2024-05-01T09:00:00Z",
+    "ChangedByName": "System (Intune)",
+    "Source": "IntuneSync"
+  },
+  {
+    "AssetTag": "LAP-1001",
+    "Action": "Assigned",
+    "FieldChanged": "Assigned To",
+    "OldValue": "",
+    "NewValue": "Alex Johnson",
+    "ChangeDate": "2024-05-02T10:30:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "MON-2001",
+    "Action": "Created",
+    "ChangeDate": "2023-11-15T08:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "MON-2001",
+    "Action": "Assigned",
+    "FieldChanged": "Assigned To",
+    "NewValue": "Maria Garcia",
+    "ChangeDate": "2023-11-16T14:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "PHN-3001",
+    "Action": "Created",
+    "ChangeDate": "2024-02-20T11:00:00Z",
+    "ChangedByName": "System (Import)",
+    "Source": "Import"
+  },
+  {
+    "AssetTag": "LAP-1004",
+    "Action": "Updated",
+    "FieldChanged": "Status",
+    "OldValue": "Assigned",
+    "NewValue": "In Repair",
+    "ChangeDate": "2024-12-01T09:15:00Z",
+    "ChangedByName": "Tech Support",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "SRV-6001",
+    "Action": "Created",
+    "ChangeDate": "2023-03-01T13:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "SRV-6001",
+    "Action": "Synced",
+    "FieldChanged": "OS Version",
+    "OldValue": "Windows Server 2022",
+    "NewValue": "Windows Server 2022 (Build 25398)",
+    "ChangeDate": "2024-11-15T02:00:00Z",
+    "ChangedByName": "System (Intune)",
+    "Source": "IntuneSync"
+  },
+  {
+    "AssetTag": "LAP-1005",
+    "Action": "Retired",
+    "FieldChanged": "Status",
+    "OldValue": "Assigned",
+    "NewValue": "Retired",
+    "ChangeDate": "2024-10-15T16:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "TAB-5002",
+    "Action": "Transferred",
+    "FieldChanged": "Assigned To",
+    "OldValue": "James Wilson",
+    "NewValue": "Michael Brown",
+    "ChangeDate": "2024-11-20T11:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual",
+    "CorrelationId": "BULK-2024-001"
+  },
+  {
+    "AssetTag": "LAP-1001",
+    "Action": "Synced",
+    "FieldChanged": "Last Check-in",
+    "ChangeDate": "2024-12-20T06:00:00Z",
+    "ChangedByName": "System (Intune)",
+    "Source": "IntuneSync"
+  },
+  {
+    "AssetTag": "DSK-4001",
+    "Action": "Updated",
+    "FieldChanged": "Location",
+    "OldValue": "Stockroom A",
+    "NewValue": "Building D - Floor 1",
+    "ChangeDate": "2024-12-18T14:30:00Z",
+    "ChangedByName": "Sarah Chen",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "LAP-1006",
+    "Action": "Created",
+    "ChangeDate": "2024-12-01T09:00:00Z",
+    "ChangedByName": "IT Admin",
+    "Source": "Manual"
+  },
+  {
+    "AssetTag": "PRN-8001",
+    "Action": "Synced",
+    "ChangeDate": "2024-12-19T03:00:00Z",
+    "ChangedByName": "System (Intune)",
+    "Source": "IntuneSync"
+  },
+  {
+    "AssetTag": "NET-7001",
+    "Action": "Created",
+    "ChangeDate": "2023-05-15T10:00:00Z",
+    "ChangedByName": "Network Admin",
+    "Source": "Manual"
+  }
+]

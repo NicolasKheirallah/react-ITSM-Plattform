@@ -1,0 +1,84 @@
+.container {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.headerRow {
+  margin-bottom: 16px;
+}
+
+.headerTitle {
+  font-weight: 600;
+}
+
+.ticketNumber {
+  font-weight: 600;
+  color: #0078d4;
+  cursor: pointer;
+}
+
+.headerCount {
+  color: #605e5c;
+}
+
+.list {
+  margin-top: 16px;
+}
+
+.panelContent {
+  padding: 16px;
+}
+
+.labelMuted {
+  color: #605e5c;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.sectionTitleSpaced {
+  margin-bottom: 16px;
+}
+
+.descriptionText {
+  white-space: pre-wrap;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 24px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #edebe9;
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.timelineItem::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #0078d4;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px #0078d4;
+}
+
+

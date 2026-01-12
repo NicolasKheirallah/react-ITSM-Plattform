@@ -1,0 +1,148 @@
+.root {
+  max-width: 900px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #323130;
+  border: 1px solid #edebe9;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.headerIcon {
+  font-size: 26px;
+  color: #605e5c;
+}
+
+.headerTitle {
+  font-weight: 600;
+}
+
+.headerSubtitle {
+  color: #605e5c;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #edebe9;
+}
+
+.actionCard {
+  border-radius: 12px;
+  border: 1px solid #edebe9;
+  padding: 16px;
+  background: #ffffff;
+}
+
+.listCard {
+  border-radius: 12px;
+  border: 1px solid #edebe9;
+  padding: 12px;
+  background: #ffffff;
+}
+
+.fieldList {
+  padding-left: 28px;
+  border-left: 2px solid #f3f2f1;
+  margin-left: 6px;
+}
+
+.headingMedium {
+  font-weight: 600;
+}
+
+.mutedText {
+  color: #605e5c;
+}
+
+.textError {
+  color: #a4262c;
+}
+
+.infoIcon {
+  color: #605e5c;
+}
+
+.warningIcon {
+  color: #d13438;
+}
+
+.introColumn {
+  min-width: 220px;
+}
+
+.progressIndicator {
+  max-width: 360px;
+}
+
+.statWrap {
+  flex-wrap: wrap;
+}
+
+.statPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.statNeutral {
+  color: #605e5c;
+  background: #f3f2f1;
+}
+
+.statSuccess {
+  color: #107c10;
+  background: #dff6dd;
+}
+
+.statWarning {
+  color: #a4262c;
+  background: #fde7e9;
+}
+
+.statusIconNeutral {
+  color: #605e5c;
+}
+
+.statusIconSuccess {
+  color: #107c10;
+}
+
+.statusIconWarning {
+  color: #a4262c;
+}
+
+.detailsTitle {
+  font-weight: 600;
+}
+
+.checklistFooter {
+  flex-wrap: wrap;
+}
+
+.dangerButton {
+  color: #a4262c;
+  border-color: #a4262c;
+}
+
+.dangerButton:hover {
+  color: #d13438;
+  border-color: #d13438;
+}
+
+.italicText {
+  font-style: italic;
+}
+
+

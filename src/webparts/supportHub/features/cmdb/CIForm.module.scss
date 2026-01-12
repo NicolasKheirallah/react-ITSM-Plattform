@@ -1,0 +1,340 @@
+
+$color-background: #ffffff;
+$color-background-subtle: #f5f5f5;
+$color-border: #e0e0e0;
+$color-border-hover: #c7c7c7;
+$color-text-primary: #242424;
+$color-text-secondary: #616161;
+$color-text-tertiary: #8a8a8a;
+$color-brand: #0078d4;
+$color-success: #107c10;
+$color-warning: #ffaa44;
+$color-error: #d13438;
+$color-purple: #5c2d91;
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.errorBanner {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.typeIndicator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, rgba($color-brand, 0.08) 0%, rgba($color-brand, 0.04) 100%);
+  border: 1px solid rgba($color-brand, 0.2);
+  border-radius: 12px;
+  margin-bottom: 4px;
+}
+
+.typeIndicatorIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $color-brand;
+  color: #ffffff;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.typeIndicatorContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.typeIndicatorLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $color-text-tertiary;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.typeIndicatorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: $color-text-primary;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.typeIndicatorDescription {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.typeChangeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  flex-shrink: 0;
+
+  i {
+    font-size: 12px;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.formSection {
+  background: $color-background;
+  border: 1px solid $color-border;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.formSectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid $color-border;
+}
+
+.formSectionIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: rgba($color-brand, 0.1);
+  color: $color-brand;
+
+  &.identification { background: rgba($color-brand, 0.1); color: $color-brand; }
+  &.lifecycle { background: rgba($color-success, 0.1); color: $color-success; }
+  &.location { background: rgba($color-purple, 0.1); color: $color-purple; }
+  &.technical { background: rgba($color-text-secondary, 0.1); color: $color-text-secondary; }
+  &.attributes { background: rgba($color-warning, 0.1); color: darken($color-warning, 15%); }
+}
+
+.formSectionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: $color-text-primary;
+}
+
+.formSectionSubtitle {
+  font-size: 12px;
+  color: $color-text-secondary;
+  margin-top: 2px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.descriptionWrapper {
+  position: relative;
+}
+
+.characterCount {
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  font-size: 11px;
+  color: $color-text-tertiary;
+}
+
+.lifecycleSelector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lifecycleOption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 16px;
+  background: $color-background-subtle;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  min-width: 80px;
+  flex: 1;
+
+  &:hover {
+    background: var(--lifecycle-bg);
+    border-color: var(--lifecycle-color);
+  }
+
+  &.lifecycleSelected {
+    background: var(--lifecycle-bg);
+    border-color: var(--lifecycle-color);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+  }
+}
+
+.lifecycleIcon {
+  font-size: 18px;
+  color: var(--lifecycle-color);
+}
+
+.lifecycleLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: $color-text-primary;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.specsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px solid $color-border;
+  border-radius: 8px;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.emptySpecs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px;
+  background: $color-background-subtle;
+  border: 1px dashed $color-border;
+  border-radius: 8px;
+  font-size: 13px;
+  color: $color-text-secondary;
+
+  i {
+    color: $color-brand;
+  }
+}
+
+.attributeRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.deleteAttrBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  color: $color-text-secondary;
+
+  &:hover {
+    background: rgba($color-error, 0.1);
+    color: $color-error;
+  }
+}
+
+.addAttributeBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: $color-background-subtle;
+  border: 1px dashed $color-border;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: $color-text-secondary;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin-top: 8px;
+  width: fit-content;
+
+  i {
+    font-size: 14px;
+    color: $color-brand;
+  }
+
+  &:hover {
+    background: $color-background;
+    border-color: $color-brand;
+    color: $color-brand;
+  }
+}
+
+.actionRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid $color-border;
+  margin-top: 8px;
+  position: sticky;
+  bottom: 0;
+  background: $color-background;
+  padding-bottom: 8px;
+}
+
+.fieldGrow {
+  flex: 1;
+}
+
+.fieldType {
+  width: 200px;
+}
+
+.attributeKey {
+  width: 150px;
+}
+
+.addAttributeButton {
+  width: 150px;
+  margin-top: 8px;
+}
+
+.actionsRow {
+  margin-top: 20px;
+}
+
+.sectionHeader {
+  font-weight: 600;
+  color: $color-text-primary;
+  margin-bottom: 8px;
+}
+
+

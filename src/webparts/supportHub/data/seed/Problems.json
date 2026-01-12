@@ -1,0 +1,38 @@
+[
+  {
+    "Title": "Recurring VPN drops",
+    "Description": "Multiple users report VPN disconnects around 10 AM.",
+    "Status": "new",
+    "Priority": "high",
+    "RootCause": "",
+    "Workaround": "Reconnect to the VPN client.",
+    "KnownError": false
+  },
+  {
+    "Title": "Exchange mailbox quota alerts",
+    "Description": "Mailboxes reaching quota limits.",
+    "Status": "in_progress",
+    "Priority": "medium",
+    "RootCause": "Retention policy misconfiguration",
+    "Workaround": "Increase quota or apply cleanup rules.",
+    "KnownError": true
+  },
+  {
+    "Title": "Intermittent Teams presence",
+    "Description": "Presence status not updating reliably.",
+    "Status": "new",
+    "Priority": "low",
+    "RootCause": "",
+    "Workaround": "Sign out and sign back in.",
+    "KnownError": false
+  },
+  {
+    "Title": "Wi-Fi controller firmware bug",
+    "Description": "Controller firmware causes client disconnects.",
+    "Status": "in_progress",
+    "Priority": "high",
+    "RootCause": "Firmware regression",
+    "Workaround": "Pin clients to legacy SSID.",
+    "KnownError": true
+  }
+]

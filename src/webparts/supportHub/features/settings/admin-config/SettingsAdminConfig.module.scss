@@ -1,0 +1,65 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.section {
+  margin-bottom: 24px;
+}
+
+.warningBox {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: "[theme: yellowLight, default: #fff100]";
+  border: 1px solid "[theme: yellow, default: #fck100]";
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: "[theme: neutralSecondary, default: #605e5c]";
+}
+
+.warningIcon {
+  color: "[theme: yellowDark, default: #d29200]";
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.primaryIcon {
+  color: "[theme: themePrimary, default: #0078d4]";
+}
+
+.sectionHeaderWrapper {
+  margin-bottom: 12px;
+}
+
+.sectionTitle {
+  font-weight: 600;
+}
+
+.summaryBox {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: "[theme: neutralLighter, default: #f3f2f1]";
+}
+
+.summaryIcon {
+  color: "[theme: green, default: #107c10]";
+}
+
+.summaryList {
+  padding-left: 28px;
+}
+
+.secondaryText {
+  color: "[theme: neutralSecondary, default: #605e5c]";
+}
+
+.italic {
+  font-style: italic;
+}
+
+

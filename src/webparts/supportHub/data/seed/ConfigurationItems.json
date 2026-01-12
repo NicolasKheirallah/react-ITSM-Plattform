@@ -1,0 +1,47 @@
+[
+  {
+    "Title": "VPN Gateway",
+    "CINumber": "CI-0001",
+    "CIType": "Service",
+    "LifecycleStatus": "Production",
+    "Description": "Corporate VPN gateway service",
+    "Environment": "Production",
+    "Location": "Azure East US"
+  },
+  {
+    "Title": "Exchange Online",
+    "CINumber": "CI-0002",
+    "CIType": "Service",
+    "LifecycleStatus": "Production",
+    "Description": "Email and calendar service",
+    "Environment": "Production",
+    "Location": "Microsoft 365"
+  },
+  {
+    "Title": "HR Portal",
+    "CINumber": "CI-0003",
+    "CIType": "Application",
+    "LifecycleStatus": "Production",
+    "Description": "Employee HR self-service portal",
+    "Environment": "Production",
+    "Location": "SharePoint Online"
+  },
+  {
+    "Title": "File Server FS-01",
+    "CINumber": "CI-0004",
+    "CIType": "Server",
+    "LifecycleStatus": "Production",
+    "Description": "Primary file server",
+    "Environment": "Production",
+    "Location": "HQ Datacenter"
+  },
+  {
+    "Title": "Build Agent 01",
+    "CINumber": "CI-0005",
+    "CIType": "Device",
+    "LifecycleStatus": "Non-Production",
+    "Description": "CI/CD build agent",
+    "Environment": "Non-Production",
+    "Location": "Azure West US"
+  }
+]

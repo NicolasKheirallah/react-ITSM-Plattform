@@ -1,0 +1,100 @@
+.container {
+  padding: 0;
+}
+
+.filterBar {
+  margin-bottom: 24px;
+  padding: 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.categoryDropdown {
+  min-width: 200px;
+}
+
+.countText {
+  color: #605e5c;
+}
+
+.loadingState {
+  padding: 48px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.cardContent {
+  padding: 16px;
+}
+
+.iconContainer {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--scb-icon-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px auto;
+}
+
+.icon {
+  font-size: 32px;
+  color: var(--scb-icon-color);
+}
+
+.cardTitle {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.cardDescription {
+  color: #605e5c;
+  text-align: center;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.deliveryText {
+  color: #107c10;
+  margin-top: 8px;
+}
+
+.emptyState {
+  padding: 48px;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  color: #c7c7c7;
+}
+
+.emptyText {
+  color: #605e5c;
+  margin-top: 16px;
+}
+
+.panelContent {
+  padding: 16px;
+}
+
+

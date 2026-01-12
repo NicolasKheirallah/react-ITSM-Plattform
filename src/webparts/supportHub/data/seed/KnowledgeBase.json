@@ -1,0 +1,44 @@
+[
+  {
+    "Title": "Reset your password",
+    "Summary": "Steps to reset your corporate password",
+    "Content": "Use the password reset portal and follow the prompts.",
+    "Category": "Identity",
+    "ViewCount": 42
+  },
+  {
+    "Title": "Connect to VPN",
+    "Summary": "How to connect to the corporate VPN",
+    "Content": "Install the VPN client and sign in with MFA.",
+    "Category": "Network",
+    "ViewCount": 30
+  },
+  {
+    "Title": "Request a new laptop",
+    "Summary": "Process to request a standard laptop",
+    "Content": "Submit the laptop request in the Service Catalog.",
+    "Category": "Hardware",
+    "ViewCount": 18
+  },
+  {
+    "Title": "Set up Teams on mobile",
+    "Summary": "Install and configure Teams on iOS/Android",
+    "Content": "Download the Teams app and sign in with your work account.",
+    "Category": "Collaboration",
+    "ViewCount": 12
+  },
+  {
+    "Title": "Report a phishing email",
+    "Summary": "How to report suspicious emails",
+    "Content": "Use the Report Message add-in or forward to phishing@contoso.com.",
+    "Category": "Security",
+    "ViewCount": 22
+  },
+  {
+    "Title": "Update your recovery info",
+    "Summary": "Keep your recovery phone and email current",
+    "Content": "Visit the security info portal to update recovery methods.",
+    "Category": "Identity",
+    "ViewCount": 9
+  }
+]

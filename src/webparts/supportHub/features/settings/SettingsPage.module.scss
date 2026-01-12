@@ -1,0 +1,26 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.container {
+  padding: 24px;
+  background-color: "[theme: neutralLighterAlt, default: #f3f2f1]";
+  min-height: 100%;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.card {
+  background-color: "[theme: white, default: #ffffff]";
+  border-radius: 8px;
+  box-shadow: "[theme: elevation4, default: 0 1.6px 3.6px 0 rgba(0,0,0,.132), 0 .3px .9px 0 rgba(0,0,0,.108)]";
+  padding: 24px;
+}
+
+.footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid "[theme: neutralLight, default: #edebe9]";
+}
+
+

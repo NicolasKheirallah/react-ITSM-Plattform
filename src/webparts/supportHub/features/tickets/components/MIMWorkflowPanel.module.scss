@@ -1,0 +1,36 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.promoteSection {
+  padding: 16px;
+  background-color: "[theme:neutralLighter, default: #f3f2f1]";
+  border-radius: 4px;
+}
+
+.mimActiveHeader {
+  padding: 16px;
+  background-color: "[theme:redDark, default: #a4262c]";
+  color: white;
+  border-radius: 4px;
+}
+
+.statusMarginTop {
+  margin-top: 4px;
+}
+
+.updateButtonRow {
+  margin-top: 8px;
+}
+
+.demoteButton {
+  background-color: transparent;
+  border-color: rgba(255, 255, 255, 0.5);
+  color: white;
+  
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: white;
+    color: white;
+  }
+}
+
+

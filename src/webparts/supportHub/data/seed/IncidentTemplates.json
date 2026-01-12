@@ -1,0 +1,62 @@
+[
+  {
+    "Title": "VPN Issue",
+    "TemplateName": "VPN Issue",
+    "Description": "Template for VPN connectivity issues",
+    "IconName": "NetworkTower",
+    "Color": "#107c10",
+    "Category": "Network",
+    "Subcategory": "VPN",
+    "Priority": "high",
+    "SubjectFormat": "VPN Issue - {User}",
+    "DescriptionFormat": "User reports VPN connection failure. Error: {ErrorCode}",
+    "DefaultAssignmentGroup": "GRP-NOC",
+    "IsActive": true,
+    "UsageCount": 12
+  },
+  {
+    "Title": "Password Reset",
+    "TemplateName": "Password Reset",
+    "Description": "Template for password reset requests",
+    "IconName": "Lock",
+    "Color": "#5c2d91",
+    "Category": "Identity",
+    "Subcategory": "Password",
+    "Priority": "low",
+    "SubjectFormat": "Password Reset - {User}",
+    "DescriptionFormat": "User requests password reset.",
+    "DefaultAssignmentGroup": "GRP-SD",
+    "IsActive": true,
+    "UsageCount": 48
+  },
+  {
+    "Title": "Teams Audio Issue",
+    "TemplateName": "Teams Audio Issue",
+    "Description": "Template for Teams audio problems",
+    "IconName": "TeamsLogo",
+    "Color": "#464eb8",
+    "Category": "Collaboration",
+    "Subcategory": "Teams",
+    "Priority": "medium",
+    "SubjectFormat": "Teams Audio Issue - {User}",
+    "DescriptionFormat": "User cannot hear audio in Teams meeting.",
+    "DefaultAssignmentGroup": "GRP-SD",
+    "IsActive": true,
+    "UsageCount": 19
+  },
+  {
+    "Title": "Mailbox Access",
+    "TemplateName": "Mailbox Access",
+    "Description": "Template for mailbox access requests",
+    "IconName": "Mail",
+    "Color": "#d13438",
+    "Category": "Messaging",
+    "Subcategory": "Exchange",
+    "Priority": "medium",
+    "SubjectFormat": "Mailbox Access - {User}",
+    "DescriptionFormat": "User requests access to mailbox {Mailbox}.",
+    "DefaultAssignmentGroup": "GRP-MSG",
+    "IsActive": true,
+    "UsageCount": 9
+  }
+]

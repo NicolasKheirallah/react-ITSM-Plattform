@@ -1,0 +1,220 @@
+
+
+:root {
+
+  --colorBrandBackground: #0f6cbd;
+  --colorBrandBackground2: #ebf3fc;
+  --colorBrandBackgroundHover: #115ea3;
+  --colorBrandBackgroundPressed: #0c3b5e;
+  --colorBrandForeground1: #0f6cbd;
+  --colorBrandForeground2: #115ea3;
+  --colorBrandStroke1: #0f6cbd;
+  --colorBrandStroke2: #b4d6fa;
+
+  --colorNeutralBackground1: #ffffff;
+  --colorNeutralBackground1Hover: #f5f5f5;
+  --colorNeutralBackground1Pressed: #e0e0e0;
+  --colorNeutralBackground1Selected: #ebebeb;
+  --colorNeutralBackground2: #fafafa;
+  --colorNeutralBackground3: #f5f5f5;
+  --colorNeutralBackground4: #f0f0f0;
+  --colorNeutralBackground5: #e0e0e0;
+  --colorNeutralBackground6: #e0e0e0;
+  --colorNeutralBackgroundDisabled: #f0f0f0;
+  --colorSubtleBackground: transparent;
+  --colorSubtleBackgroundHover: #f5f5f5;
+  --colorSubtleBackgroundPressed: #e0e0e0;
+  --colorSubtleBackgroundSelected: #ebebeb;
+
+  --colorNeutralForeground1: #242424;
+  --colorNeutralForeground2: #424242;
+  --colorNeutralForeground3: #616161;
+  --colorNeutralForeground4: #707070;
+  --colorNeutralForegroundDisabled: #bdbdbd;
+  --colorNeutralForegroundOnBrand: #ffffff;
+
+  --colorNeutralStroke1: #d1d1d1;
+  --colorNeutralStroke1Hover: #c7c7c7;
+  --colorNeutralStroke1Pressed: #b3b3b3;
+  --colorNeutralStroke2: #e0e0e0;
+  --colorNeutralStroke3: #f0f0f0;
+  --colorNeutralStrokeAccessible: #616161;
+  --colorNeutralStrokeDisabled: #e0e0e0;
+
+  --colorStatusSuccessBackground1: #f1faf1;
+  --colorStatusSuccessBackground2: #9fd89f;
+  --colorStatusSuccessBackground3: #107c10;
+  --colorStatusSuccessForeground1: #0e700e;
+  --colorStatusSuccessForeground2: #094509;
+  --colorStatusSuccessForeground3: #ffffff;
+  --colorStatusSuccessBorder1: #9fd89f;
+  --colorStatusSuccessBorder2: #107c10;
+
+  --colorStatusWarningBackground1: #fff9f5;
+  --colorStatusWarningBackground2: #fdcfb4;
+  --colorStatusWarningBackground3: #f7630c;
+  --colorStatusWarningForeground1: #bc4b09;
+  --colorStatusWarningForeground2: #8a3707;
+  --colorStatusWarningForeground3: #ffffff;
+  --colorStatusWarningBorder1: #fdcfb4;
+  --colorStatusWarningBorder2: #f7630c;
+
+  --colorStatusDangerBackground1: #fdf3f4;
+  --colorStatusDangerBackground2: #eeacb2;
+  --colorStatusDangerBackground3: #c50f1f;
+  --colorStatusDangerForeground1: #b10e1c;
+  --colorStatusDangerForeground2: #6e0811;
+  --colorStatusDangerForeground3: #ffffff;
+  --colorStatusDangerBorder1: #eeacb2;
+  --colorStatusDangerBorder2: #c50f1f;
+
+  --colorStatusInfoBackground1: #f0f6ff;
+  --colorStatusInfoBackground2: #a9d3f2;
+  --colorStatusInfoBackground3: #0078d4;
+  --colorStatusInfoForeground1: #0068b7;
+  --colorStatusInfoForeground2: #004377;
+
+  --colorPaletteRedBackground1: #fdf3f4;
+  --colorPaletteRedBackground2: #eeacb2;
+  --colorPaletteRedBackground3: #c50f1f;
+  --colorPaletteRedForeground1: #b10e1c;
+  --colorPaletteRedForeground2: #6e0811;
+  --colorPaletteRedBorder1: #eeacb2;
+  --colorPaletteRedBorder2: #c50f1f;
+
+  --colorPaletteGreenBackground1: #f1faf1;
+  --colorPaletteGreenBackground2: #9fd89f;
+  --colorPaletteGreenBackground3: #107c10;
+  --colorPaletteGreenForeground1: #0e700e;
+  --colorPaletteGreenForeground2: #094509;
+  --colorPaletteGreenBorder1: #9fd89f;
+  --colorPaletteGreenBorder2: #107c10;
+
+  --colorPaletteYellowBackground1: #fffef5;
+  --colorPaletteYellowBackground2: #feee66;
+  --colorPaletteYellowBackground3: #fde300;
+  --colorPaletteYellowForeground1: #817400;
+  --colorPaletteYellowForeground2: #4c4400;
+  --colorPaletteYellowBorder1: #feee66;
+  --colorPaletteYellowBorder2: #fde300;
+
+  --colorPaletteOrangeBackground1: #fff9f5;
+  --colorPaletteOrangeBackground2: #fdcfb4;
+  --colorPaletteOrangeBackground3: #f7630c;
+  --colorPaletteOrangeForeground1: #bc4b09;
+  --colorPaletteOrangeForeground2: #8a3707;
+  --colorPaletteOrangeBorder1: #fdcfb4;
+  --colorPaletteOrangeBorder2: #f7630c;
+
+  --colorPaletteBlueBackground1: #f0f6ff;
+  --colorPaletteBlueBackground2: #a9d3f2;
+  --colorPaletteBlueBackground3: #0078d4;
+  --colorPaletteBlueForeground1: #0068b7;
+  --colorPaletteBlueForeground2: #004377;
+  --colorPaletteBlueBorder1: #a9d3f2;
+  --colorPaletteBlueBorder2: #0078d4;
+
+  --colorPalettePurpleBackground1: #f7f5ff;
+  --colorPalettePurpleBackground2: #c6b1de;
+  --colorPalettePurpleBackground3: #5c2e91;
+  --colorPalettePurpleForeground1: #5c2e91;
+  --colorPalettePurpleForeground2: #3b1d5d;
+  --colorPalettePurpleBorder1: #c6b1de;
+  --colorPalettePurpleBorder2: #5c2e91;
+
+  --colorPaletteTealBackground1: #f0fafa;
+  --colorPaletteTealBackground2: #9bd9db;
+  --colorPaletteTealBackground3: #038387;
+  --colorPaletteTealForeground1: #037679;
+  --colorPaletteTealForeground2: #024d4f;
+  --colorPaletteTealBorder1: #9bd9db;
+  --colorPaletteTealBorder2: #038387;
+
+  --spacingHorizontalNone: 0;
+  --spacingHorizontalXXS: 2px;
+  --spacingHorizontalXS: 4px;
+  --spacingHorizontalSNudge: 6px;
+  --spacingHorizontalS: 8px;
+  --spacingHorizontalMNudge: 10px;
+  --spacingHorizontalM: 12px;
+  --spacingHorizontalL: 16px;
+  --spacingHorizontalXL: 20px;
+  --spacingHorizontalXXL: 24px;
+  --spacingHorizontalXXXL: 32px;
+
+  --spacingVerticalNone: 0;
+  --spacingVerticalXXS: 2px;
+  --spacingVerticalXS: 4px;
+  --spacingVerticalSNudge: 6px;
+  --spacingVerticalS: 8px;
+  --spacingVerticalMNudge: 10px;
+  --spacingVerticalM: 12px;
+  --spacingVerticalL: 16px;
+  --spacingVerticalXL: 20px;
+  --spacingVerticalXXL: 24px;
+  --spacingVerticalXXXL: 32px;
+
+  --borderRadiusNone: 0;
+  --borderRadiusSmall: 2px;
+  --borderRadiusMedium: 4px;
+  --borderRadiusLarge: 6px;
+  --borderRadiusXLarge: 8px;
+  --borderRadiusCircular: 10000px;
+
+  --fontFamilyBase: 'Segoe UI', 'Segoe UI Web (West European)', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;
+  --fontFamilyMonospace: Consolas, 'Courier New', Courier, monospace;
+
+  --fontSizeBase100: 10px;
+  --fontSizeBase200: 12px;
+  --fontSizeBase300: 14px;
+  --fontSizeBase400: 16px;
+  --fontSizeBase500: 20px;
+  --fontSizeBase600: 24px;
+
+  --fontWeightRegular: 400;
+  --fontWeightMedium: 500;
+  --fontWeightSemibold: 600;
+  --fontWeightBold: 700;
+
+  --lineHeightBase100: 14px;
+  --lineHeightBase200: 16px;
+  --lineHeightBase300: 20px;
+  --lineHeightBase400: 22px;
+  --lineHeightBase500: 28px;
+  --lineHeightBase600: 32px;
+
+  --shadow2: 0px 1px 2px rgba(0, 0, 0, 0.14), 0px 0px 2px rgba(0, 0, 0, 0.12);
+  --shadow4: 0px 2px 4px rgba(0, 0, 0, 0.14), 0px 0px 2px rgba(0, 0, 0, 0.12);
+  --shadow8: 0px 4px 8px rgba(0, 0, 0, 0.14), 0px 0px 2px rgba(0, 0, 0, 0.12);
+  --shadow16: 0px 8px 16px rgba(0, 0, 0, 0.14), 0px 0px 2px rgba(0, 0, 0, 0.12);
+  --shadow28: 0px 14px 28px rgba(0, 0, 0, 0.24), 0px 0px 8px rgba(0, 0, 0, 0.20);
+  --shadow64: 0px 32px 64px rgba(0, 0, 0, 0.24), 0px 0px 8px rgba(0, 0, 0, 0.20);
+
+  --shadowBrand: 0px 2px 4px rgba(15, 108, 189, 0.3);
+
+  --durationUltraFast: 50ms;
+  --durationFaster: 100ms;
+  --durationFast: 150ms;
+  --durationNormal: 200ms;
+  --durationGentle: 250ms;
+  --durationSlow: 300ms;
+  --durationSlower: 400ms;
+  --durationUltraSlow: 500ms;
+
+  --curveAccelerateMax: cubic-bezier(1, 0, 1, 1);
+  --curveAccelerateMid: cubic-bezier(0.7, 0, 1, 0.5);
+  --curveAccelerateMin: cubic-bezier(0.8, 0, 1, 1);
+  --curveDecelerateMax: cubic-bezier(0, 0, 0, 1);
+  --curveDecelerateMid: cubic-bezier(0.1, 0.9, 0.2, 1);
+  --curveDecelerateMin: cubic-bezier(0.33, 0, 0.1, 1);
+  --curveEasyEase: cubic-bezier(0.33, 0, 0.67, 1);
+  --curveEasyEaseMax: cubic-bezier(0.8, 0, 0.1, 1);
+  --curveLinear: cubic-bezier(0, 0, 1, 1);
+
+  --strokeWidthThin: 1px;
+  --strokeWidthThick: 2px;
+  --strokeWidthThicker: 3px;
+  --strokeWidthThickest: 4px;
+}
+
+

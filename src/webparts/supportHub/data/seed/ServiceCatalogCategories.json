@@ -1,0 +1,47 @@
+[
+  {
+    "Title": "Hardware",
+    "Description": "Laptops, monitors, and peripherals",
+    "IconName": "LaptopSecure",
+    "Color": "#0078d4",
+    "SortOrder": 1,
+    "IsActive": true,
+    "ConfigJson": "{\"description\":\"Laptops, monitors, and peripherals\",\"descriptions\":{\"en-US\":\"Laptops, monitors, and peripherals\"},\"iconName\":\"LaptopSecure\",\"color\":\"#0078d4\",\"sortOrder\":1,\"isActive\":true}"
+  },
+  {
+    "Title": "Software",
+    "Description": "Standard software requests",
+    "IconName": "AppIconDefault",
+    "Color": "#5c2d91",
+    "SortOrder": 2,
+    "IsActive": true,
+    "ConfigJson": "{\"description\":\"Standard software requests\",\"descriptions\":{\"en-US\":\"Standard software requests\"},\"iconName\":\"AppIconDefault\",\"color\":\"#5c2d91\",\"sortOrder\":2,\"isActive\":true}"
+  },
+  {
+    "Title": "Access",
+    "Description": "Access and permissions",
+    "IconName": "Permissions",
+    "Color": "#038387",
+    "SortOrder": 3,
+    "IsActive": true,
+    "ConfigJson": "{\"description\":\"Access and permissions\",\"descriptions\":{\"en-US\":\"Access and permissions\"},\"iconName\":\"Permissions\",\"color\":\"#038387\",\"sortOrder\":3,\"isActive\":true}"
+  },
+  {
+    "Title": "Collaboration",
+    "Description": "Teams, SharePoint, and OneDrive services",
+    "IconName": "TeamsLogo",
+    "Color": "#464eb8",
+    "SortOrder": 4,
+    "IsActive": true,
+    "ConfigJson": "{\"description\":\"Teams, SharePoint, and OneDrive services\",\"descriptions\":{\"en-US\":\"Teams, SharePoint, and OneDrive services\"},\"iconName\":\"TeamsLogo\",\"color\":\"#464eb8\",\"sortOrder\":4,\"isActive\":true}"
+  },
+  {
+    "Title": "Security",
+    "Description": "Security tools and services",
+    "IconName": "Shield",
+    "Color": "#d13438",
+    "SortOrder": 5,
+    "IsActive": true,
+    "ConfigJson": "{\"description\":\"Security tools and services\",\"descriptions\":{\"en-US\":\"Security tools and services\"},\"iconName\":\"Shield\",\"color\":\"#d13438\",\"sortOrder\":5,\"isActive\":true}"
+  }
+]

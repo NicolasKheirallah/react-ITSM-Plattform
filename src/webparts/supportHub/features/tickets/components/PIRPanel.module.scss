@@ -1,0 +1,41 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.headerSection {
+  background-color: "[theme:neutralLighterAlt, default: #f8f8f8]";
+}
+
+.statusBadge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.statusBadgePublished {
+  background-color: "[theme:greenLight, default: #a8d3bf]";
+}
+
+.statusBadgeDefault {
+  background-color: "[theme:neutralLight, default: #edebe9]";
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lessonsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.eventTypeBadge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background-color: "[theme:themeLighter, default: #deecf9]";
+  color: "[theme:themeDark, default: #004578]";
+}
+
+

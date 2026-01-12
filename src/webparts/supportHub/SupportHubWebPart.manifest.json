@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "c7e4f2a1-3b5d-4e8a-9f6c-2d1b7a8e5c3f",
+  "alias": "SupportHubWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": [
+    "SharePointWebPart",
+    "TeamsPersonalApp",
+    "TeamsTab",
+    "SharePointFullPage"
+  ],
+  "supportsThemeVariants": true,
+  "supportsFullBleed": true,
+  "preconfiguredEntries": [
+    {
+      "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+      "group": {
+        "default": "IT Services"
+      },
+      "title": {
+        "default": "M365 Support Hub"
+      },
+      "description": {
+        "default": "Enterprise IT Service Management - Incidents, Changes, CMDB, and SLA tracking"
+      },
+      "officeFabricIconFontName": "Headset",
+      "properties": {
+        "defaultAssignmentGroup": "",
+        "businessHoursStart": "09:00",
+        "businessHoursEnd": "17:00",
+        "businessDays": "1,2,3,4,5",
+        "enableChangeModule": true,
+        "enableCmdbModule": true,
+        "enableSlaBadges": true
+      }
+    }
+  ]
+}

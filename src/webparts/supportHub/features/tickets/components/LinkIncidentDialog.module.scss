@@ -1,0 +1,10 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.resultsContainer {
+  height: 300px;
+  position: relative;
+  border: 1px solid "[theme:neutralLight, default: #edebe9]";
+  overflow: auto;
+}
+
+

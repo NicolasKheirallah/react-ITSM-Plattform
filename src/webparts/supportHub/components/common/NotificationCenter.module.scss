@@ -1,0 +1,87 @@
+.callout :global(.ms-Callout-main) {
+  width: 360px;
+  border-radius: 12px;
+  box-shadow: var(--elevation64, 0 20px 40px rgba(0, 0, 0, 0.2));
+  overflow: hidden;
+  background-color: var(--white, #ffffff);
+}
+
+.header {
+  padding: 16px 20px;
+  background-color: var(--white, #ffffff);
+  border-bottom: 1px solid var(--neutralLighter, #edebe9);
+}
+
+.title {
+  font-weight: 600;
+  color: var(--neutralPrimary, #323130);
+}
+
+.actionButton {
+  border: none;
+  height: 28px;
+}
+
+.listContainer {
+  max-height: 400px;
+  overflow-y: auto;
+  width: 100%;
+}
+
+.notificationItem {
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  position: relative;
+  border-bottom: 1px solid var(--neutralLighter, #edebe9);
+}
+
+.notificationItem:hover {
+  background-color: var(--neutralLighter, #edebe9);
+}
+
+.notificationItemUnread {
+  background-color: var(--neutralLighterAlt, #f8f8f8);
+}
+
+.unreadIndicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--themePrimary, #0078d4);
+  position: absolute;
+  left: 8px;
+  top: 20px;
+}
+
+.timestamp {
+  color: var(--neutralSecondary, #605e5c);
+  margin-top: 4px;
+  display: block;
+}
+
+.emptyState {
+  padding: 40px;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 32px;
+  color: var(--neutralTertiary, #a19f9d);
+  margin-bottom: 12px;
+}
+
+.emptyText {
+  color: var(--neutralSecondary, #605e5c);
+  display: block;
+}
+
+.messageRead {
+  font-weight: 400;
+}
+
+.messageUnread {
+  font-weight: 600;
+}
+
+

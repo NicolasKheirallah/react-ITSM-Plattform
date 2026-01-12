@@ -1,0 +1,26 @@
+[
+  {
+    "Title": "PIR - VPN outage",
+    "TicketId": "INC-1001",
+    "PIRStatus": "in_progress",
+    "RootCause": "Misconfigured firewall rule",
+    "ImpactAnalysis": "VPN unavailable for 30 minutes",
+    "TimelineJson": "[]",
+    "LessonsLearnedJson": "[]",
+    "ActionItemsJson": "[]",
+    "LeadInvestigatorId": "lead-001",
+    "ScheduledDate": "2025-12-15"
+  },
+  {
+    "Title": "PIR - Wi-Fi degradation",
+    "TicketId": "INC-1005",
+    "PIRStatus": "draft",
+    "RootCause": "",
+    "ImpactAnalysis": "Wireless performance degraded for 2 hours",
+    "TimelineJson": "[]",
+    "LessonsLearnedJson": "[]",
+    "ActionItemsJson": "[]",
+    "LeadInvestigatorId": "lead-002",
+    "ScheduledDate": "2026-01-10"
+  }
+]

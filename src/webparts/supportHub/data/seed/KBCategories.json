@@ -1,0 +1,27 @@
+[
+  {
+    "Title": "Identity",
+    "Description": "Accounts and authentication",
+    "IsActive": true
+  },
+  {
+    "Title": "Network",
+    "Description": "Connectivity and VPN",
+    "IsActive": true
+  },
+  {
+    "Title": "Hardware",
+    "Description": "Devices and peripherals",
+    "IsActive": true
+  },
+  {
+    "Title": "Collaboration",
+    "Description": "Teams, SharePoint, and OneDrive",
+    "IsActive": true
+  },
+  {
+    "Title": "Security",
+    "Description": "Security and compliance topics",
+    "IsActive": true
+  }
+]

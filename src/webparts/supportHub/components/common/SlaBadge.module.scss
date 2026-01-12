@@ -1,0 +1,80 @@
+.badge {
+  color: #605e5c;
+  background-color: transparent;
+  border: 1px solid transparent;
+  cursor: default;
+  user-select: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.badge:focus {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.badgeSmall {
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+
+.badgeMedium {
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.badgeLarge {
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+
+.icon {
+  color: currentColor;
+}
+
+.iconSmall {
+  font-size: 12px;
+}
+
+.iconMedium {
+  font-size: 14px;
+}
+
+.iconLarge {
+  font-size: 18px;
+}
+
+.badgeText {
+  color: currentColor;
+  font-weight: 600;
+}
+
+.tooltipHost {
+  display: inline-block;
+}
+
+.slaOnTrack {
+  color: #107c10;
+  background-color: rgba(16, 124, 16, 0.1);
+  border-color: rgba(16, 124, 16, 0.35);
+}
+
+.slaAtRisk {
+  color: #ff8c00;
+  background-color: rgba(255, 140, 0, 0.12);
+  border-color: rgba(255, 140, 0, 0.35);
+}
+
+.slaBreached {
+  color: #d13438;
+  background-color: rgba(209, 52, 56, 0.12);
+  border-color: rgba(209, 52, 56, 0.35);
+}
+
+.slaUnknown {
+  color: #605e5c;
+  background-color: rgba(96, 94, 92, 0.12);
+  border-color: rgba(96, 94, 92, 0.3);
+}
+
+

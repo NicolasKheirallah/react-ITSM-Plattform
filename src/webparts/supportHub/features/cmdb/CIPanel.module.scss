@@ -1,0 +1,127 @@
+.panelRoot :global(.ms-Panel-scrollableContent) {
+  height: 100%;
+}
+
+.panelRoot :global(.ms-Panel-content) {
+  padding: 0;
+}
+
+.panelHeader {
+  padding: 16px 24px;
+  border-bottom: 1px solid #edebe9;
+  background-color: #faf9f8;
+  width: 100%;
+}
+
+.panelContent {
+  padding: 24px;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.headerIcon {
+  font-size: 24px;
+  color: #0078d4;
+}
+
+.headerTitle {
+  font-weight: 600;
+}
+
+.headerMeta {
+  color: #605e5c;
+}
+
+.messageBar {
+  margin: 16px;
+}
+
+.emptyItalic {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.tagPill {
+  padding: 4px 12px;
+  background-color: #f3f2f1;
+  border-radius: 16px;
+  font-size: 12px;
+  color: #323130;
+}
+
+.attributesTitle {
+  font-weight: 600;
+}
+
+.fieldLabel {
+  font-weight: 400;
+  color: #605e5c;
+  font-size: 12px;
+}
+
+.fieldValue {
+  color: #323130;
+}
+
+.fieldValueMultiline {
+  white-space: pre-wrap;
+}
+
+.relationshipItem {
+  padding: 12px;
+  background-color: #faf9f8;
+  border-radius: 4px;
+}
+
+.relationshipIcon {
+  color: #0078d4;
+}
+
+.relationshipName {
+  font-weight: 600;
+}
+
+.relationshipType {
+  color: #605e5c;
+}
+
+.flexGrow {
+  flex: 1;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.statusProduction {
+  background-color: rgba(16, 124, 16, 0.12);
+  color: #107c10;
+}
+
+.statusDevelopment {
+  background-color: rgba(0, 120, 212, 0.12);
+  color: #0078d4;
+}
+
+.statusRetiring {
+  background-color: rgba(255, 140, 0, 0.16);
+  color: #ff8c00;
+}
+
+.statusRetired {
+  background-color: rgba(96, 94, 92, 0.16);
+  color: #605e5c;
+}
+
+.statusPlanning {
+  background-color: rgba(135, 100, 184, 0.16);
+  color: #8764b8;
+}
+
+

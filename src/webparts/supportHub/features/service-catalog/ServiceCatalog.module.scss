@@ -1,0 +1,253 @@
+.root {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.header {
+  padding: 16px 24px;
+  border-bottom: 1px solid #e0e0e0;
+  background: #ffffff;
+}
+
+.catalogTitle {
+  font-weight: 600;
+  color: #242424;
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  font-size: 14px;
+  color: #616161;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.searchBox {
+  width: 280px;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    background: #ffffff;
+    border-color: #c7c7c7;
+  }
+
+  :global(.ms-SearchBox-iconContainer) {
+    display: none;
+  }
+
+  :global(.ms-SearchBox) {
+    border: none;
+    background: transparent;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  :global(.ms-SearchBox-field) {
+    font-size: 14px;
+    padding: 8px 12px 8px 36px;
+    color: #242424;
+
+    &::placeholder {
+      color: #8a8a8a;
+    }
+  }
+}
+
+.main {
+  height: calc(100% - 65px);
+  overflow: hidden;
+}
+
+.navPane {
+  padding: 20px 16px;
+  background: #fafafa;
+  border-right: 1px solid #e0e0e0;
+  overflow-y: auto;
+}
+
+.contentPane {
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 280px));
+  gap: 16px;
+  justify-content: start;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 4px;
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sectionTitle {
+  font-weight: 600;
+  color: #242424;
+  font-size: 16px;
+}
+
+.sectionCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #616161;
+  background: #f0f0f0;
+  border-radius: 10px;
+}
+
+.seeAllLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: #0078d4;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.seeAllIcon {
+  font-size: 10px;
+}
+
+.skeletonTitle {
+  width: 160px;
+  height: 20px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 4px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px dashed #e0e0e0;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  color: #c7c7c7;
+  margin-bottom: 16px;
+}
+
+.emptyText {
+  color: #616161;
+  font-size: 14px;
+}
+
+.floatingCart {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 28px;
+  background: #0078d4;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 120, 212, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.15s ease;
+  z-index: 100;
+
+  i {
+    font-size: 22px;
+  }
+
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 120, 212, 0.5);
+    background: #106ebe;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.cartBadge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  background: #d13438;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+}
+
+.separator {
+  border: 0;
+  border-top: 1px solid #edebe9;
+  width: 100%;
+}
+
+.cartItem {
+  padding: 12px;
+  border: 1px solid #edebe9;
+  border-radius: 8px;
+  background: #faf9f8;
+}
+
+.cartMeta {
+  color: #605e5c;
+}
+
+

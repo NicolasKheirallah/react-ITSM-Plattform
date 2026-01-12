@@ -1,0 +1,263 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.permissionsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: fadeIn 0.4s ease-out;
+  padding-bottom: 40px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.headerContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  margin: -24px -24px 24px -24px; 
+  
+  i {
+    font-size: 24px;
+    color: #0078d4;
+  }
+}
+
+.headerText {
+  display: flex;
+  flex-direction: column;
+}
+
+.headerTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #323130;
+  margin: 0;
+}
+
+.headerDescription {
+  font-size: 13px;
+  color: #605e5c;
+  margin-top: 4px;
+}
+
+.adminSection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #edebe9;
+
+  i {
+    font-size: 18px;
+    color: #0078d4;
+  }
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #323130;
+  margin: 0;
+}
+
+.adminGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+
+  @media screen and (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.adminCard {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); 
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); 
+    border-color: #e1dfdd;
+    transform: translateY(-2px);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+
+  i {
+    font-size: 24px;
+    color: #605e5c;
+    background: #f3f2f1;
+    padding: 10px;
+    border-radius: 50%;
+  }
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+.cardDescription {
+  font-size: 12px;
+  color: #605e5c;
+  margin-top: 4px;
+}
+
+.pickerContainer {
+  
+  :global {
+    .ms-BasePicker-text {
+      min-height: 42px; 
+      border-radius: 4px;
+    }
+  }
+}
+
+.warningBox {
+  background-color: #fde7e9;
+  border-left: 4px solid #a80000;
+  padding: 12px 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 16px;
+
+  i {
+    color: #a80000;
+    font-size: 16px;
+    margin-top: 2px;
+  }
+
+  strong {
+    display: block;
+    color: #a80000;
+    margin-bottom: 4px;
+  }
+
+  span {
+    font-size: 12px;
+    color: #323130;
+  }
+}
+
+.moduleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.moduleCard {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1.6px 3.6px rgba(0, 0, 0, 0.13), 0 0.3px 0.9px rgba(0, 0, 0, 0.11); 
+  border: 1px solid #edebe9;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+
+  &.disabled {
+    opacity: 0.7;
+    background: #fcfcfc;
+    
+    .moduleIcon {
+      background: #e1dfdd;
+      color: #a19f9d;
+    }
+  }
+
+  &:hover:not(.disabled) {
+    box-shadow: 0 3.2px 7.2px rgba(0, 0, 0, 0.13), 0 0.6px 1.8px rgba(0, 0, 0, 0.11); 
+    border-color: #0078d4;
+    cursor: default;
+  }
+}
+
+.moduleHeaderRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.moduleInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.moduleIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  
+  
+  background: #eff6fc;
+  color: #0078d4;
+}
+
+.moduleMeta {
+  display: flex;
+  flex-direction: column;
+}
+
+.moduleName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #201f1e;
+}
+
+.moduleDescription {
+  font-size: 11px;
+  color: #605e5c;
+  margin-top: 2px;
+}
+
+.accessControl {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px dashed #e1dfdd;
+  
+  .accessLabel {
+    font-size: 11px;
+    font-weight: 600;
+    color: #605e5c;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+  }
+}
+
+

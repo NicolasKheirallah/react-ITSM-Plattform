@@ -1,0 +1,35 @@
+[
+  {
+    "Title": "VPN outage update",
+    "TicketId": "INC-1001",
+    "MessageType": "Update",
+    "Subject": "VPN connectivity degraded",
+    "MessageContent": "We are investigating intermittent VPN connectivity issues.",
+    "SentTo": "All Staff",
+    "SentMethod": "Email",
+    "SentDate": "2025-12-14T09:30:00Z",
+    "SentBy": "noc"
+  },
+  {
+    "Title": "VPN outage resolved",
+    "TicketId": "INC-1001",
+    "MessageType": "Resolution",
+    "Subject": "VPN connectivity restored",
+    "MessageContent": "VPN service has been fully restored.",
+    "SentTo": "All Staff",
+    "SentMethod": "Email",
+    "SentDate": "2025-12-14T10:10:00Z",
+    "SentBy": "noc"
+  },
+  {
+    "Title": "Wi-Fi degradation notice",
+    "TicketId": "INC-1005",
+    "MessageType": "Initial",
+    "Subject": "Wi-Fi performance issues at HQ",
+    "MessageContent": "We are investigating Wi-Fi performance at HQ.",
+    "SentTo": "HQ Staff",
+    "SentMethod": "Teams",
+    "SentDate": "2026-01-04T15:45:00Z",
+    "SentBy": "noc"
+  }
+]

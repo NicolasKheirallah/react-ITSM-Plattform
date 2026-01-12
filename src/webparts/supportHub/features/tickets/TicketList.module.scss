@@ -1,0 +1,396 @@
+.container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #f5f5f5;
+}
+
+.filterTabs {
+  display: flex;
+  gap: 4px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.filterTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #616161;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #f5f5f5;
+    color: #242424;
+  }
+}
+
+.filterTabActive {
+  background: #e8f4fd;
+  color: #0078d4;
+
+  &:hover {
+    background: #deecf9;
+    color: #0078d4;
+  }
+
+  .filterCount {
+    background: #0078d4;
+    color: #ffffff;
+  }
+}
+
+.filterCount {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #f0f0f0;
+  color: #616161;
+  min-width: 20px;
+  text-align: center;
+}
+
+.searchRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 320px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  font-size: 14px;
+  color: #616161;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.searchBox {
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+
+  &:hover {
+    background: #ffffff;
+    border-color: #c7c7c7;
+  }
+
+  :global(.ms-SearchBox-iconContainer) {
+    display: none;
+  }
+
+  :global(.ms-SearchBox) {
+    border: none;
+    background: transparent;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  :global(.ms-SearchBox-field) {
+    font-size: 14px;
+    padding: 8px 12px 8px 36px;
+    color: #242424;
+  }
+}
+
+.filterDropdown {
+  width: 150px;
+
+  :global(.ms-Dropdown-title) {
+    border-radius: 6px;
+    border-color: #e0e0e0;
+    font-size: 13px;
+  }
+}
+
+.ticketCount {
+  color: #616161;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.ticketList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.ticketRow {
+  display: flex;
+  align-items: stretch;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  overflow: hidden;
+  position: relative;
+
+  &:hover {
+    border-color: #c7c7c7;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+}
+
+.ticketRowHovered {
+  border-color: #0078d4;
+  box-shadow: 0 2px 8px rgba(0, 120, 212, 0.12);
+}
+
+.priorityBar {
+  width: 4px;
+  background: var(--priority-color, #8a8886);
+  flex-shrink: 0;
+}
+
+.ticketContent {
+  flex: 1;
+  padding: 12px 16px;
+  min-width: 0;
+}
+
+.ticketHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.ticketIdSection {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.typeIcon {
+  font-size: 14px;
+  color: #616161;
+}
+
+.ticketId {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0078d4;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.ticketSubject {
+  flex: 1;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #242424;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.slaBadge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.04);
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  i {
+    font-size: 12px;
+  }
+}
+
+.ticketMeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.requester {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #424242;
+
+  :global(.ms-Persona-primaryText) {
+    font-size: 12px;
+  }
+}
+
+.createdDate {
+  font-size: 12px;
+  color: #8a8a8a;
+  margin-left: auto;
+}
+
+.unassigned {
+  font-size: 12px;
+  color: #8a8a8a;
+  font-style: italic;
+}
+
+.hoverActions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 12px;
+  background: linear-gradient(90deg, transparent 0%, #ffffff 20%);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+
+  &.visible {
+    opacity: 1;
+  }
+}
+
+.actionBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+
+  &:hover {
+    background: #f5f5f5;
+  }
+
+  i {
+    font-size: 14px;
+    color: #616161;
+  }
+}
+
+.loadMore {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.loadMoreBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #424242;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background: #f5f5f5;
+    border-color: #c7c7c7;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  i {
+    font-size: 12px;
+  }
+}
+
+.pivotRoot {
+  display: none;
+}
+
+.filters {
+  display: none;
+}
+
+.listContainer {
+  display: none;
+}
+
+.filterDropdownSm {
+  width: 150px;
+}
+
+.filterDropdownMd {
+  width: 200px;
+}
+
+.countText {
+  color: #605e5c;
+}
+
+.ticketNumberLink {
+  font-weight: 600;
+}
+
+.subjectText {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.personaEmpty {
+  color: #605e5c;
+  font-style: italic;
+}
+
+.personaCompact :global(.ms-Persona-primaryText) {
+  font-size: 12px;
+}
+
+.mutedText {
+  color: #605e5c;
+}
+
+.detailsList :global(.ms-DetailsRow) {
+  cursor: pointer;
+}
+
+.detailsList :global(.ms-DetailsRow:hover) {
+  background-color: #f3f2f1;
+}
+
+

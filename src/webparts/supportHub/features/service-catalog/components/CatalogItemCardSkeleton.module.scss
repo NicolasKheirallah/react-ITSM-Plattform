@@ -1,0 +1,113 @@
+
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@mixin skeleton-base {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e8e8e8 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 4px;
+}
+
+.card {
+  width: 100%;
+  min-width: 220px;
+  max-width: 280px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 16px 12px;
+}
+
+.iconSkeleton {
+  @include skeleton-base;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.titleSection {
+  flex: 1;
+  min-width: 0;
+}
+
+.titleSkeleton {
+  @include skeleton-base;
+  width: 85%;
+  height: 16px;
+  margin-bottom: 8px;
+}
+
+.tagSkeleton {
+  @include skeleton-base;
+  width: 60px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.body {
+  padding: 0 16px 12px;
+  flex: 1;
+}
+
+.descriptionSkeleton {
+  @include skeleton-base;
+  width: 100%;
+  height: 12px;
+  margin-bottom: 8px;
+}
+
+.descriptionSkeletonShort {
+  @include skeleton-base;
+  width: 70%;
+  height: 12px;
+  margin-bottom: 12px;
+}
+
+.metaSkeleton {
+  @include skeleton-base;
+  width: 80px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-top: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.priceSkeleton {
+  @include skeleton-base;
+  width: 48px;
+  height: 18px;
+}
+
+.buttonSkeleton {
+  @include skeleton-base;
+  width: 56px;
+  height: 32px;
+  border-radius: 6px;
+}
+
+

@@ -1,0 +1,69 @@
+.container {
+  padding: 48px;
+  text-align: center;
+  background-color: #faf9f8;
+  border-radius: 8px;
+  border: 1px dashed #d2d0ce;
+}
+
+.containerCompact {
+  padding: 24px;
+}
+
+.icon {
+  font-size: 48px;
+  color: #8a8886;
+  margin-bottom: 16px;
+}
+
+.iconCompact {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-weight: 600;
+  color: #323130;
+}
+
+.description {
+  color: #605e5c;
+  max-width: 400px;
+}
+
+.action {
+  margin-top: 16px;
+}
+
+.actionCompact {
+  margin-top: 8px;
+}
+
+.errorContainer {
+  padding: 24px;
+  text-align: center;
+  background-color: #fde7e9;
+  border-radius: 8px;
+  border: 1px solid #f1707b;
+}
+
+.errorIcon {
+  font-size: 32px;
+  color: #a4262c;
+}
+
+.errorTitle {
+  font-weight: 600;
+  color: #a4262c;
+}
+
+.errorMessage {
+  color: #605e5c;
+  max-width: 400px;
+}
+
+.errorAction {
+  margin-top: 8px;
+}
+
+
