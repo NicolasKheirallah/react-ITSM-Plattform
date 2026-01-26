@@ -1,4 +1,132 @@
+declare interface IMIMCommunicationPanelStrings {
+  DraftTitle: string;
+  CommTypeLabel: string;
+  ChannelLabel: string;
+  RecipientsLabel: string;
+  RecipientsPlaceholder: string;
+  SubjectLabel: string;
+  BodyLabel: string;
+  SendButton: string;
+  SendingButton: string;
+  HistoryTitle: string;
+  NoHistory: string;
+  ConfirmTitle: string;
+  ConfirmText: string;
+  ConfirmSend: string;
+  ConfirmCancel: string;
+  SuccessMessage: string;
+  ErrorMessage: string;
+  CommTypes: {
+    StatusUpdate: string;
+    Stakeholder: string;
+    AllHands: string;
+    Resolution: string;
+  };
+  Channels: {
+    Email: string;
+    Teams: string;
+    Both: string;
+  };
+}
+
+declare interface ITicketDetailsStrings {
+  Requester: string;
+  AssignedTo: string;
+  AssignmentGroup: string;
+  Category: string;
+  CreatedOn: string;
+  ModifiedOn: string;
+  Description: string;
+  Unassigned: string;
+  TicketResolvedBanner: string;
+  TicketResolvedMessage: string;
+  ChangeStatusLabel: string;
+  AssignGroupLabel: string;
+  MimBannerMajor: string;
+  MimBannerCritical: string;
+  TabRequestDetails: string;
+  TabActivity: string;
+  TabRelated: string;
+  TabMajorIncident: string;
+  TabPir: string;
+  ApprovalHeader: string;
+  ExplainTooltip: string;
+  AiAnalysis: {
+    SuggestionHeader: string;
+    ApplyAll: string;
+    ApplyPriority: string;
+    ApplyCategory: string;
+    ApplyKeyPoints: string;
+    KeyPoints: string;
+    PrioritySuggestion: string;
+    CategorySuggestion: string;
+    Sentiment: string;
+    SentimentPositive: string;
+    SentimentNegative: string;
+    SentimentNeutral: string;
+    Confidence: string;
+    GeneratedByCopilot: string;
+    FeedbackThanks: string;
+  };
+  ConfirmTraigeTitle: string;
+  ConfirmTriageDescription: string;
+  Apply: string;
+  Cancel: string;
+}
+
+declare interface ISettingsAutomationStrings {
+  CopilotSectionTitle: string;
+  CopilotSectionDescription: string;
+  TokenEndpointLabel: string;
+  TokenEndpointPlaceholder: string;
+  MessageTemplateLabel: string;
+  MessageTemplatePlaceholder: string;
+  MessageTemplateDescription: string;
+  CorsWarning: string;
+  PayloadConfigTitle: string;
+  PayloadModeBasic: string;
+  PayloadModeAdvanced: string;
+  IncludeFieldsLabel: string;
+  IncludeFieldsPlaceholder: string;
+  SwitchToAdvancedNote: string;
+  SelectAll: string;
+  SelectFieldsDescription: string;
+  CategoryBasicInfo: string;
+  CategoryPeople: string;
+  CategoryDatesSLA: string;
+  CustomDataTitle: string;
+  CustomDataDescription: string;
+  AddField: string;
+  NoCustomFields: string;
+  KeyPlaceholder: string;
+  ValuePlaceholder: string;
+  PreviewTitle: string;
+}
+
+declare interface ITemplateGalleryStrings {
+  Header: string;
+  SearchPlaceholder: string;
+  ResultsCountSingle: string;
+  ResultsCountPlural: string;
+  ResultsCountWithSearch: string;
+  EmptyStateNoResultsTitle: string;
+  EmptyStateNoResultsDescription: string;
+  EmptyStateCategoryDescription: string;
+  UseTemplateButton: string;
+  CancelButton: string;
+  PreviewTitle: string;
+  PreviewLabelRuleName: string;
+  PreviewLabelTrigger: string;
+  PreviewLabelDescription: string;
+  PreviewLabelCondition: string;
+  PreviewLabelAuthType: string;
+}
+
 declare interface ISupportHubWebPartStrings {
+  TicketDetails: ITicketDetailsStrings;
+  MIMCommunicationPanel: IMIMCommunicationPanelStrings;
+  SettingsAutomation: ISettingsAutomationStrings;
+  TemplateGallery: ITemplateGalleryStrings;
   PropertyPaneDescription: string;
   DataSourceGroupName: string;
   DefaultsGroupName: string;
@@ -68,9 +196,25 @@ declare interface ISupportHubWebPartStrings {
   SaveProfile: string;
   CreateProfile: string;
   AppTitle: string;
+  TicketsTab: string;
   MyTicketsTab: string;
   MyAssignedTab: string;
+  MyOrgTab: string;
   TeamQueueTab: string;
+  AllTicketsTab: string;
+  AllTicketsLabel: string;
+  MyTeamLabel: string;
+  AssignedToMeLabel: string;
+  UnassignedOnlyLabel: string;
+  NoAssignmentGroupsMessage: string;
+  TicketViewScopeLabel: string;
+  RoleGroupsTitle: string;
+  AgentGroupsTitle: string;
+  AgentGroupsDescription: string;
+  AgentGroupsPlaceholder: string;
+  ChangeManagerGroupsTitle: string;
+  ChangeManagerGroupsDescription: string;
+  ChangeManagerGroupsPlaceholder: string;
   ChangesTab: string;
   CmdbTab: string;
   MyRequestsTab: string;
@@ -123,6 +267,7 @@ declare interface ISupportHubWebPartStrings {
   InitFailedTitle: string;
   FeatureDashboard: string;
   FeatureMyAssignedTickets: string;
+  FeatureTickets: string;
   FeatureChanges: string;
   FeatureProblems: string;
   FeatureCmdb: string;
@@ -227,6 +372,8 @@ declare interface ISupportHubWebPartStrings {
   AssignedTo: string;
   TicketListActionsColumn: string;
   TicketListAssignToMeLabel: string;
+  ClearSelectionLabel: string;
+  BulkSelectionCount: string;
   TicketListAllStatuses: string;
   TicketListAllPriorities: string;
   TicketListAllGroups: string;
@@ -277,6 +424,8 @@ declare interface ISupportHubWebPartStrings {
   TicketSelectGroup: string;
   Unassigned: string;
   TicketActivityStatusChangedPrefix: string;
+  TicketResolutionLabel: string;
+  ResolvedBy: string;
   TicketActivityApprovalAccepted: string;
   TicketActivityApprovalRejected: string;
   TicketErrorCreate: string;
@@ -343,13 +492,49 @@ declare interface ISupportHubWebPartStrings {
   SettingsAutomationEmptyTitle: string;
   SettingsAutomationEmptyDescription: string;
   SettingsBlackoutLoadError: string;
-  SettingsBlackoutSaveError: string;
   SettingsAutomationNote: string;
   SettingsAutomationTriggerLabel: string;
   SettingsAutomationActiveLabel: string;
   SettingsAutomationInactiveLabel: string;
   SettingsAutomationTitle: string;
   SettingsAutomationDescription: string;
+  SettingsAutomationRuleName: string;
+  SettingsAutomationRuleDescription: string;
+  SettingsAutomationEnableRule: string;
+  SettingsAutomationHttpTriggerUrl: string;
+  SettingsAutomationHttpTriggerUrlDesc: string;
+  SettingsAutomationTestTrigger: string;
+  SettingsAutomationTesting: string;
+  SettingsAutomationTestSuccess: string;
+  SettingsAutomationTestFailed: string;
+  SettingsAutomationConnected: string;
+  SettingsAutomationTriggeredTimes: string;
+  SettingsAutomationNewRule: string;
+  SettingsAutomationEditRule: string;
+  SettingsAutomationSaveRule: string;
+  SettingsAutomationBasicInfo: string;
+  SettingsAutomationPowerAutomateFlow: string;
+  SettingsAutomationOpenPowerAutomate: string;
+  SettingsAutomationFlowInstructions: string;
+  SettingsAutomationExpectedPayload: string;
+  SettingsAutomationDeleteConfirm: string;
+  SettingsAutomationValidationRuleName: string;
+  SettingsAutomationValidationTrigger: string;
+  SettingsAutomationValidationUrl: string;
+  SettingsAutomationValidationUrlStart: string;
+  SettingsAutomationValidationUrlHost: string;
+  SettingsAutomationValidationUrlSig: string;
+  SettingsAutomationError401: string;
+  SettingsAutomationAuthType: string;
+  SettingsAutomationAuthSAS: string;
+  SettingsAutomationAuthOAuth: string;
+  SettingsAutomationAuthNote: string;
+  SettingsAutomationOAuthResource: string;
+  SettingsAutomationValidationCondition: string;
+  SettingsAutomationConditionField: string;
+  SettingsAutomationConditionOperator: string;
+  SettingsAutomationConditionValue: string;
+  SettingsAutomationSaveError: string;
   SettingsAdminUserCount: string;
   SettingsSiteCollectionAdmins: string;
   SettingsAdminTitle: string;
@@ -683,6 +868,13 @@ declare interface ISupportHubWebPartStrings {
   TicketListFilterStatusAria: string;
   TicketListFilterPriorityAria: string;
   TicketListFilterGroupAria: string;
+  TicketListAllQueues: string;
+  TicketListQueueFilter: string;
+  TicketListSummarize: string;
+  TicketListAutoRefresh: string;
+  TicketListJustNow: string;
+  TicketListOneMinuteAgo: string;
+  TicketListMinutesAgo: string;
   StatusNew: string;
   StatusInProgress: string;
   StatusOnHold: string;
@@ -768,6 +960,10 @@ declare interface ISupportHubWebPartStrings {
   SettingsTabGeneral: string;
   SettingsTabServiceCatalog: string;
   SettingsTabProvisioning: string;
+  SettingsTabAssignmentGroups: string;
+  SettingsTabITAM: string;
+  SettingsTabCopilot: string;
+  SettingsTabEmail: string;
   ProvisioningSuccessMessage: string;
   SettingsTabTemplates: string;
   SettingsTabKnowledgeBase: string;
@@ -1462,6 +1658,21 @@ declare interface ISupportHubWebPartStrings {
   SettingsPortalModeEmployee: string;
   SettingsPortalModeAgent: string;
   SettingsContextNotAvailable: string;
+  SettingsBusinessHoursDescription: string;
+  SettingsBrandingDescription: string;
+  SettingsLogoDisplayLocation: string;
+  SettingsPrimaryColorPreview: string;
+  SettingsSecondaryColorPreview: string;
+  SettingsAnnouncementsBannerTitle: string;
+  SettingsSlaDescription: string;
+  SettingsSlaLowRisk: string;
+  SettingsSlaWarningZone: string;
+  SettingsSlaHighRisk: string;
+  SettingsPortalDefaultsDescription: string;
+  SettingsModuleChanges: string;
+  SettingsModuleCmdb: string;
+  SettingsModuleAccess: string;
+  SettingsContextMissingError: string;
   SettingsBannerStyleInfo: string;
   SettingsBannerStyleSuccess: string;
   SettingsBannerStyleWarning: string;
@@ -1595,6 +1806,622 @@ declare interface ISupportHubWebPartStrings {
   TicketCreatedSuccessTitle: string;
   TicketCreatedSuccessMessage: string;
   ViewTicket: string;
+
+  // ITAM
+  ItamStockroom: string;
+  ItamSupportTeam: string;
+  ItamPurchaseDate: string;
+  ItamWarrantySupportLink: string;
+  ItamDeviceIdIntune: string;
+  ItamEntraDeviceId: string;
+  ItamMacAddress: string;
+  ItamIpAddress: string;
+  ItamOsVersion: string;
+  ItamLastCheckIn: string;
+  ItamHardwareHash: string;
+  ItamImageUrl: string;
+  ItamNotes: string;
+  ItamLoadingHistory: string;
+  ItamNoHistory: string;
+  ItamLoadingDashboard: string;
+  ItamTotalAssets: string;
+  ItamTotalValue: string;
+  ItamPurchaseCost: string;
+  ItamDepreciatedValue: string;
+  ItamInStock: string;
+  ItamReadyToAssign: string;
+  ItamLoadingM365Licenses: string;
+  ItamLoadingUsers: string;
+  ItamSelectUsers: string;
+  ItamM365LicenseSubtitle: string;
+  ItamTotalLicenses: string;
+  ItamAssigned: string;
+  ItamAvailable: string;
+  ItamLicenseTypes: string;
+  ItamAllLicenses: string;
+  ItamNoLicenses: string;
+  ItamNoAssignedUsers: string;
+
+  // Changes
+  ChangeAssignmentGroup: string;
+  ChangeTestPlan: string;
+  ChangePlannedStart: string;
+  ChangePlannedEnd: string;
+  ChangeOutageRequired: string;
+  ChangeOutageStart: string;
+  ChangeOutageEnd: string;
+  ChangeRiskLevel: string;
+  ChangeCABMeetingDate: string;
+  ChangeCABLocation: string;
+  ChangeCABMeetingLink: string;
+  ChangeCABSelectRequest: string;
+  ChangeLoadingStandardTemplates: string;
+  ChangeSelectCABMeeting: string;
+
+  // CMDB
+  CmdbCIType: string;
+  CmdbBasicInfo: string;
+  CmdbLifecycleState: string;
+  CmdbLocationEnv: string;
+  CmdbTechSpecs: string;
+  CmdbCustomAttributes: string;
+  CmdbNoSpecificFields: string;
+  CmdbAuditPrevious: string;
+  CmdbAuditNew: string;
+  CmdbAuditLoading: string;
+  CmdbAuditNoActivity: string;
+
+  // Knowledge
+  KBBasicInfo: string;
+  KBSummary: string;
+  KBArticleContent: string;
+  KBPublicationStatus: string;
+
+  // Common
+  IconPickerLabel: string;
+  IconPickerSearch: string;
+  IconPickerPlaceholder: string;
+  IconPickerCustomName: string;
+  IconPickerCustomPlaceholder: string;
+  IconPickerDialogChoose: string;
+  IconPickerDialogUse: string;
+  IconPickerDialogCancel: string;
+  IconPickerDialogSearch: string;
+
+  // Round 2 & 3 - CMDB
+  CmdbSearchPlaceholder: string;
+  CmdbExampleCl: string;
+  CmdbDescPlaceholder: string;
+  CmdbLocationPlaceholder: string;
+  CmdbKeyPlaceholder: string;
+  CmdbValuePlaceholder: string;
+  CmdbImportButton: string;
+  CmdbExportButton: string;
+  CmdbZoomIn: string;
+  CmdbZoomOut: string;
+  CmdbReset: string;
+
+  // Round 2 & 3 - ITAM
+  ItamSearchAssetsPlaceholder: string;
+  ItamStatusPlaceholder: string;
+  ItamTypePlaceholder: string;
+  ItamAssetExample: string;
+  ItamSerialExample: string;
+  ItamModelExample: string;
+  ItamLocationPlaceholder: string;
+  ItamStockroomPlaceholder: string;
+  ItamVendorExample: string;
+  ItamWarrantyExample: string;
+  ItamMacExample: string;
+  ItamIpExample: string;
+  ItamOsExample: string;
+  ItamHardwareHashPlaceholder: string;
+  ItamImageUrlPlaceholder: string;
+  ItamNotesPlaceholder: string;
+  ItamRemoveLicense: string;
+  ItamAssignLicense: string;
+  ItamDashboardTitle: string;
+  ItamAllAssetsTitle: string;
+  ItamLicensesTitle: string;
+  ItamActionsTitle: string;
+  ItamRetireAction: string;
+  ItamClearAction: string;
+  ItamCheckAction: string;
+
+  // Round 2 & 3 - Problem
+  ProblemTitlePlaceholder: string;
+  ProblemDescPlaceholder: string;
+  ProblemRootCausePlaceholder: string;
+  ProblemWorkaroundPlaceholder: string;
+
+  // Round 2 & 3 - Knowledge
+  KBTitlePlaceholder: string;
+  KBSummaryPlaceholder: string;
+  KBContentPlaceholder: string;
+
+  // Round 2 & 3 - Changes
+  ChangeSearchTemplates: string;
+  ChangeSelectChange: string;
+  ChangeSelectMeeting: string;
+  ChangeAgendaTitle: string;
+  ChangeCalendarTitle: string;
+  ChangeNoMeetingSelected: string;
+  ChangeSelectMeetingDesc: string;
+  ChangeEditMeeting: string;
+  ChangeAddToAgenda: string;
+  ChangeScheduleMeeting: string;
+  ChangeRiskAssessment: string;
+  ChangeBackToChanges: string;
+  ChangeCABWorkbench: string;
+
+  // Round 2 & 3 - Common
+  ButtonCancel: string;
+  ButtonSave: string;
+  ButtonEdit: string;
+  ButtonDelete: string;
+  ButtonClose: string;
+
+  // Generic
+  Incidents: string;
+  Changes: string;
+  Problems: string;
+  RelatedItems: string;
+  Activity: string;
+
+  // Round 3 - IconPicker
+  IconPickerSelect: string;
+  IconPickerDialogTitle: string;
+  IconPickerDialogSubText: string;
+
+  // Round 3 - Services
+  ProvisioningFailedWithDetails: string;
+  SettingsCreationFailed: string;
+  KBSearchSourceFailed: string;
+
+  // Round 4 - Validation
+  ValidationRequired: string;
+  ValidationMinLength: string;
+  ValidationMaxLength: string;
+  ValidationEmail: string;
+  ValidationFutureDate: string;
+  ValidationDateRange: string;
+  ValidationFileSize: string;
+  ValidationFileType: string;
+  ValidationSubjectRequired: string;
+  ValidationDescriptionRequired: string;
+  ValidationCategoryRequired: string;
+  ValidationPriorityRequired: string;
+  ValidationImplementationPlanRequired: string;
+  ValidationBackoutPlanRequired: string;
+  ValidationPlannedEndDateRequired: string;
+  ValidationRiskLevelRequired: string;
+  ValidationChangeTypeRequired: string;
+
+  // Round 5 - Deep Dive
+  MIMPromoteTitle: string;
+  MIMPromoteText: string;
+  MIMPromoteButton: string;
+  MIMDemoteButton: string;
+  MIMUpdateStatusButton: string;
+  MIMImpactedServicesLabel: string;
+  MIMAffectedUsersLabel: string;
+  MIMStatusLabel: string;
+  MIMActiveHeader: string;
+  MIMTimelineHeader: string;
+  MIMDeclaredOn: string;
+  MIMResolvedOn: string;
+  MIMDemoteConfirm: string;
+  MIMPromoteError: string;
+  MIMDemoteError: string;
+  MIMUpdateStatusError: string;
+  MIMCriticalWarning: string;
+
+  RiskQ1Text: string;
+  RiskQ1Opt1: string;
+  RiskQ1Opt2: string;
+  RiskQ1Opt3: string;
+  RiskQ1Opt4: string;
+
+  RiskQ2Text: string;
+  RiskQ2Opt1: string;
+  RiskQ2Opt2: string;
+  RiskQ2Opt3: string;
+  RiskQ2Opt4: string;
+
+  RiskQ3Text: string;
+  RiskQ3Opt1: string;
+  RiskQ3Opt2: string;
+  RiskQ3Opt3: string;
+  RiskQ3Opt4: string;
+
+  RiskQ4Text: string;
+  RiskQ4Opt1: string;
+  RiskQ4Opt2: string;
+  RiskQ4Opt3: string;
+  RiskQ4Opt4: string;
+
+  RiskQ5Text: string;
+  RiskQ5Opt1: string;
+  RiskQ5Opt2: string;
+  RiskQ5Opt3: string;
+  RiskQ5Opt4: string;
+
+  RiskAssessmentCompletedOn: string;
+  RiskAssessmentScore: string;
+
+  // Round 6 - Accessibility & Edge Cases
+  AriaLabelItemPreviewOptions: string;
+  AriaLabelITAMViews: string;
+  AltBrandLogo: string;
+
+  SCBErrorFlowUrlFormat: string;
+  SCBErrorAccessDenied: string;
+  SCBErrorNoGraphUser: string;
+  SCBErrorItemNameCategoryRequired: string;
+  SCBErrorPriceCostNegative: string;
+  SCBErrorBundleEmpty: string;
+  SCBErrorApprovalNoFlow: string;
+  SCBErrorApprovalInvalidFlow: string;
+  SCBErrorSaveItem: string;
+
+  SCBPreviewOverview: string;
+  SCBPreviewForm: string;
+  SCBPreviewGovernance: string;
+  SCBPreviewSetupIssues: string;
+  SCBPreviewNoFields: string;
+  SCBPreviewGeneral: string;
+  SCBPreviewPricing: string;
+  SCBPreviewPrice: string;
+  SCBPreviewDeliveryTime: string;
+  SCBPreviewRequiresApproval: string;
+  SCBPreviewApprovalProfile: string;
+  SCBPreviewFlowMode: string;
+  SCBPreviewFlowUrls: string;
+
+  // Round 7: Accessibility & Alerts
+  PIRPublishConfirm: string;
+  PIRDeleteActionConfirm: string;
+  PIRDeleteTimelineEventConfirm: string;
+  PIRRemoveEventTitle: string;
+
+  ItamWarrantyCheckRequiresFields: string;
+  ItamWarrantyFound: string;
+
+  ItamLicenseRemoveConfirm: string;
+  ItamLicenseRemoveFailed: string;
+  ItamLicenseAssignmentComplete: string;
+  ItamLicenseAssignFailed: string;
+
+  ItamSyncComplete: string;
+  ItamSyncFailed: string;
+  ItamRetireAssetConfirm: string;
+
+  Duplicate: string;
+  CmdbImportComplete: string;
+  CmdbImportFailed: string;
+  MoveUp: string;
+  MoveDown: string;
+  QueueWorkloadTitle: string;
+  LoadingLabel: string;
+  QueueWorkloadNoQueues: string;
+  AssignmentGroupsTitle: string;
+  AssignmentGroupDialogTitleNew: string;
+  AssignmentGroupDialogTitleEdit: string;
+  AssignmentGroupNewButton: string;
+  AssignmentGroupNameLabel: string;
+  AssignmentGroupDescriptionLabel: string;
+  AssignmentGroupEmailLabel: string;
+  AssignmentGroupEmailDescription: string;
+  AssignmentGroupManagerLabel: string;
+  AssignmentGroupMembersLabel: string;
+  AssignmentGroupAadGroupsLabel: string;
+  AssignmentGroupDeleteConfirm: string;
+  AssignmentGroupDeleteDependencyError: string;
+  AssignmentGroupDuplicateError: string;
+  AssignmentGroupCreatedSuccess: string;
+  AssignmentGroupUpdatedSuccess: string;
+  AssignmentGroupDeletedSuccess: string;
+  AssignmentGroupsEmptyState: string;
+
+  // Copilot Chat Assistant
+  CopilotChatOpen: string;
+  CopilotChatTitle: string;
+  CopilotChatWelcome: string;
+  CopilotInputPlaceholder: string;
+  CopilotThinking: string;
+  CopilotErrorGeneric: string;
+
+  // Copilot Changes Assistant
+  CopilotChangesAssistantTitle: string;
+  CopilotChangesAnalyzeRisk: string;
+  CopilotChangesGenerateChecklist: string;
+  CopilotChangesSummarizeImpact: string;
+  CopilotChangesAssistantHelp: string;
+
+  // Draft Replies
+  DraftReplyButton: string;
+  DraftReplySuggestion: string;
+  UseSuggestion: string;
+  RegenerateDraft: string;
+  DraftingReply: string;
+
+  // Duplicate Detection
+  DuplicatesFound: string;
+  ViewDuplicate: string;
+  CreateAnyway: string;
+  CheckingDuplicates: string;
+  SimilarityScore: string;
+
+  // Auto-Linking
+  AutoLinked: string;
+  LinkingTickets: string;
+  RelatedTicketsFound: string;
+
+  // Sentiment
+  SentimentPositive: string;
+  SentimentNeutral: string;
+  SentimentNegative: string;
+  SentimentTracking: string;
+
+  // Smart Assignment
+  AssignmentSuggestion: string;
+  AcceptSuggestion: string;
+  OverrideSuggestion: string;
+  CalculatingAssignment: string;
+
+  // Streaming
+  StreamingResponse: string;
+  StreamError: string;
+
+  // Condition Builder
+  SettingsAutomationConditionBuilderTitle: string;
+  SettingsAutomationConditionBuilderVisual: string;
+  SettingsAutomationConditionBuilderJson: string;
+  SettingsAutomationConditionBuilderInfo: string;
+  SettingsAutomationConditionBuilderNoConditions: string;
+  SettingsAutomationConditionBuilderAdd: string;
+  SettingsAutomationConditionBuilderCondition: string;
+  SettingsAutomationConditionBuilderRemove: string;
+  SettingsAutomationConditionBuilderField: string;
+  SettingsAutomationConditionBuilderOperator: string;
+  SettingsAutomationConditionBuilderValue: string;
+  SettingsAutomationConditionBuilderSelectValue: string;
+  SettingsAutomationConditionBuilderEnterValue: string;
+  SettingsAutomationConditionBuilderAddAnother: string;
+  SettingsAutomationConditionBuilderAnd: string;
+  SettingsAutomationConditionBuilderAdvanced: string;
+  SettingsAutomationConditionBuilderJsonLabel: string;
+  SettingsAutomationConditionBuilderSupportedOperators: string;
+  SettingsAutomationConditionBuilderMultiple: string;
+  SettingsEmailTitle: string;
+  SettingsEmailDescription: string;
+  SettingsEmailToTicketTitle: string;
+  SettingsEmailToTicketDescription: string;
+  SettingsEmailToTicketNote: string;
+  SettingsEmailToTicketEnabled: string;
+  ToggleOn: string;
+  ToggleOff: string;
+  SettingsEmailToTicketMailbox: string;
+  SettingsEmailToTicketMailboxDesc: string;
+  SettingsEmailToTicketCategory: string;
+  SettingsEmailToTicketPriority: string;
+  SettingsLogoPreview: string;
+  SettingsBannerPreview: string;
+  SettingsBannerPreviewMessage: string;
+  SettingsAutomationBrowseTemplates: string;
+  SettingsAutomationAppIdUri: string;
+  // Copilot Settings
+  SettingsCopilotTitle: string;
+  SettingsCopilotDescription: string;
+  SettingsCopilotLicenseNote: string;
+  SettingsCopilotSuggestions: string;
+  SettingsCopilotSuggestionsDesc: string;
+  SettingsCopilotKbSiteUrl: string;
+  SettingsCopilotKbSiteUrlDesc: string;
+  SettingsCopilotChat: string;
+  SettingsCopilotChatDesc: string;
+  SettingsCopilotWebGrounding: string;
+  SettingsCopilotWebGroundingDesc: string;
+  SettingsCopilotSystemPrompt: string;
+  SettingsCopilotSystemPromptDesc: string;
+  SettingsCopilotWelcomeMessage: string;
+  SettingsCopilotWelcomeMessageDesc: string;
+  SettingsCopilotMaxHistory: string;
+  SettingsCopilotMaxHistoryDesc: string;
+  SettingsCopilotPosition: string;
+  SettingsCopilotPositionDesc: string;
+  SettingsCopilotPositionLeft: string;
+  SettingsCopilotPositionRight: string;
+  SettingsCopilotSimilarTickets: string;
+  SettingsCopilotSimilarTicketsDesc: string;
+  SettingsCopilotMeetingInsights: string;
+  SettingsCopilotMeetingInsightsDesc: string;
+  SettingsCopilotDraftReplies: string;
+  SettingsCopilotDraftRepliesDesc: string;
+  SettingsCopilotDuplicateDetection: string;
+  SettingsCopilotDuplicateDetectionDesc: string;
+  SettingsCopilotDuplicateThreshold: string;
+  SettingsCopilotDuplicateThresholdDesc: string;
+  SettingsCopilotAutoLinking: string;
+  SettingsCopilotAutoLinkingDesc: string;
+  SettingsCopilotSentiment: string;
+  SettingsCopilotSentimentDesc: string;
+  SettingsCopilotSmartAssignment: string;
+  SettingsCopilotSmartAssignmentDesc: string;
+  SettingsCopilotAutoTriage: string;
+  SettingsCopilotAutoTriageDesc: string;
+  SettingsCopilotRiskAnalysis: string;
+  SettingsCopilotRiskAnalysisDesc: string;
+  SettingsCopilotStreaming: string;
+  SettingsCopilotStreamingDesc: string;
+  // General Settings
+  SettingsBusinessHoursTitle: string;
+  SettingsBusinessHoursDesc: string;
+  SettingsBrandingTitle: string;
+  SettingsBrandingDesc: string;
+  SettingsAnnouncementsTitle: string;
+  SettingsSlaTitle: string;
+  SettingsSlaDesc: string;
+  SettingsDefaultModeTitle: string;
+  SettingsDefaultModeDesc: string;
+  // Permissions Settings
+  SettingsPermissionsHeader: string;
+  SettingsPermissionsHeaderDesc: string;
+  SettingsModuleChanges: string;
+  SettingsModuleCmdb: string;
+  SettingsModuleAccess: string;
+  SettingsAutomationTestTooltip: string;
+  PortalTrackRequest: string;
+  PortalGetHelp: string;
+  GreetingMorning: string;
+  GreetingAfternoon: string;
+  GreetingEvening: string;
+  CopilotChatTitle: string;
+  CopilotChatWelcome: string;
+  CopilotChatWelcomeAgent: string;
+  CopilotChatWelcomeUser: string;
+  CopilotChatClearConversation: string;
+  CopilotChatMinimize: string;
+  CopilotChatExpand: string;
+  CopilotChatClose: string;
+  CopilotChatCloseWithEsc: string;
+  CopilotChatNoLicense: string;
+  CopilotChatConnecting: string;
+  CopilotChatConnected: string;
+  CopilotChatRoleLabel: string;
+  CopilotChatRoleAgent: string;
+  CopilotChatRoleUser: string;
+  CopilotChatWebToggleAria: string;
+  CopilotChatWebLabel: string;
+  CopilotChatWebOn: string;
+  CopilotChatWebOff: string;
+  CopilotChatScopeLabel: string;
+  CopilotChatScopeAll: string;
+  CopilotChatScopeCatalog: string;
+  CopilotChatScopeMyTickets: string;
+  CopilotChatScopeTeamQueue: string;
+  CopilotChatScopeAllTickets: string;
+  CopilotChatScopeAuto: string;
+  CopilotChatTicketContextLoading: string;
+  CopilotChatTicketContextReady: string;
+  CopilotChatTicketContextUnavailable: string;
+  CopilotChatTicketFallback: string;
+  CopilotChatNotAvailable: string;
+  CopilotChatRefreshTicketContext: string;
+  CopilotChatSafetyFollowup: string;
+  CopilotChatFindingSources: string;
+  CopilotChatDisambiguationPrompt: string;
+  CopilotChatDisambiguationSelection: string;
+  CopilotChatAgentAssistLabel: string;
+  CopilotChatAgentAssistLoading: string;
+  CopilotChatAgentAssistEmpty: string;
+  CopilotChatRetryIn: string;
+  CopilotChatRetry: string;
+  CopilotChatCopy: string;
+  CopilotChatCopied: string;
+  CopilotChatCopyAria: string;
+  CopilotChatHelpful: string;
+  CopilotChatNotHelpful: string;
+  CopilotChatHelpfulAria: string;
+  CopilotChatNotHelpfulAria: string;
+  CopilotChatFeedbackHelpfulQuestion: string;
+  CopilotChatFeedbackMissingQuestion: string;
+  CopilotChatFeedbackThanks: string;
+  CopilotChatFeedbackReasonAccurate: string;
+  CopilotChatFeedbackReasonClear: string;
+  CopilotChatFeedbackReasonActionable: string;
+  CopilotChatFeedbackReasonIncorrect: string;
+  CopilotChatFeedbackReasonMissingDetails: string;
+  CopilotChatFeedbackReasonTooGeneric: string;
+  CopilotChatReferences: string;
+  CopilotChatThinking: string;
+  CopilotChatSuggestedActionsLabel: string;
+  CopilotChatInputPlaceholder: string;
+  CopilotChatInputAria: string;
+  CopilotChatSendAria: string;
+  CopilotChatSendTitle: string;
+  CopilotChatSupportRequestSubject: string;
+  CopilotChatTicketSummarySubject: string;
+  CopilotChatTicketSummaryDescription: string;
+  CopilotChatTicketSummaryStatus: string;
+  CopilotChatTicketSummaryPriority: string;
+  CopilotChatTicketSummaryCategory: string;
+  CopilotChatTicketSummaryRecentComments: string;
+  CopilotChatCatalogFound: string;
+  CopilotChatCatalogCategory: string;
+  CopilotChatCatalogDeliverySameDay: string;
+  CopilotChatCatalogDeliveryOneDay: string;
+  CopilotChatCatalogDeliveryMultipleDays: string;
+  CopilotChatCatalogPriceFree: string;
+  CopilotChatCatalogPrice: string;
+  CopilotChatCatalogOtherMatches: string;
+  CopilotChatCatalogSuggestedActionsHint: string;
+  CopilotChatSensitiveRequestDetected: string;
+  CopilotChatConfirmRequest: string;
+  CopilotChatConfirmRequestMessage: string;
+  CopilotChatAddToCartAction: string;
+  CopilotChatRequestCatalogAction: string;
+  CopilotChatRequestCatalogMessage: string;
+  CopilotChatOpenServiceCatalog: string;
+  CopilotChatCreateTicket: string;
+  CopilotChatGoToTickets: string;
+  CopilotChatSourcesUsed: string;
+  CopilotChatNoSourcesResponse: string;
+  CopilotChatMultipleCatalogMatches: string;
+  CopilotChatNeedMoreContextAgent: string;
+  CopilotChatNeedMoreContextUser: string;
+  CopilotChatSafetyReasonAccess: string;
+  CopilotChatSafetyReasonDestructive: string;
+  CopilotChatQuickActionDraftPromptAgent: string;
+  CopilotChatQuickActionDraftPromptUser: string;
+  CopilotChatQuickActionSummarizePromptAgent: string;
+  CopilotChatQuickActionSummarizePromptUser: string;
+  CopilotChatQuickActionNextStepsPromptAgent: string;
+  CopilotChatQuickActionNextStepsPromptUser: string;
+  CopilotChatQuickActionDraftLabel: string;
+  CopilotChatQuickActionSummarizeLabel: string;
+  CopilotChatQuickActionNextStepsLabelAgent: string;
+  CopilotChatQuickActionNextStepsLabelUser: string;
+  CopilotChatQuickActionAnalyzeRiskLabel: string;
+  CopilotChatQuickActionAnalyzeRiskPrompt: string;
+  CopilotChatQuickActionImpactSummaryLabel: string;
+  CopilotChatQuickActionImpactSummaryPrompt: string;
+  CopilotChatContextTicket: string;
+  CopilotChatContextChange: string;
+  CopilotChatContextPage: string;
+  CopilotChatContextLine: string;
+  CopilotChatAudienceLine: string;
+  CopilotChatResponsePersona: string;
+  CopilotChatIntentLine: string;
+  CopilotChatIntentDesc: string;
+  CopilotChatScopeLine: string;
+  CopilotChatScopeDesc: string;
+  CopilotChatUserLine: string;
+  CopilotChatPersonalizationDesc: string;
+  CopilotChatRoleContextLine: string;
+  CopilotChatUserProfileDesc: string;
+  CopilotChatPolicyLine: string;
+  CopilotChatSafetyPolicyDesc: string;
+  CopilotChatRequesterPolicyLine: string;
+  CopilotChatRequesterGuardrailDesc: string;
+  CopilotChatLocaleLine: string;
+  CopilotChatLocaleDesc: string;
+  CopilotChatFormatHowTo: string;
+  CopilotChatFormatTroubleshoot: string;
+  CopilotChatFormatRequest: string;
+  CopilotChatFormatGuidanceDesc: string;
+  CopilotChatSafetyGuardrailLine: string;
+  CopilotChatSafetyGuardrailDesc: string;
+  CopilotChatCatalogMatchesLine: string;
+  CopilotChatCatalogMatchesDesc: string;
+  CopilotChatCatalogGuidanceLine: string;
+  CopilotChatGuidanceDesc: string;
+  CopilotChatPreferredKbLine: string;
+  CopilotChatSourcePreferenceDesc: string;
+  CopilotChatCartFull: string;
+  CopilotChatCartAlreadyAdded: string;
+  CopilotChatCartAddFailed: string;
+  CopilotChatCartAdded: string;
 }
 
 declare module "SupportHubWebPartStrings" {
